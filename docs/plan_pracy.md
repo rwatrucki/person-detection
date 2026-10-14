@@ -95,9 +95,6 @@ osobno dla każdego zbioru testowego.
 | 6. Ocena końcowa | Ocena wybranych rozwiązań na obu zbiorach testowych, analiza błędów | Notebook `04_wyniki_i_wykresy.ipynb`, tabele i wykresy |
 | 7. Opracowanie pracy | Opis metod i wyników, wnioski, ograniczenia oraz prezentacja | Tekst pracy i prezentacja |
 
-Terminy etapów zostaną dopisane po ustaleniu daty oddania pracy.
-Opis danych i metodyki można przygotowywać równolegle z analizą.
-
 ## 6. Oczekiwane rezultaty i ograniczenia
 
 Rezultatem będą odtwarzalne notebooki, porównanie jakości modeli,
@@ -126,5 +123,3 @@ ewentualną nierównowagę klas i różnice między okresami pomiarowymi.
 - Jaki jest termin oddania planu i gotowej pracy?
 - Czy proponowany zakres modeli i eksperymentów jest wystarczający?
 
-Plan opiera się na obecnych ustaleniach w README projektu. Zgodność
-z dokumentem wymagań uczelni wymaga jeszcze sprawdzenia.
