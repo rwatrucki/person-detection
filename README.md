@@ -14,40 +14,58 @@ Przygotowano strukturę projektu i konfigurację. Dane nie zostały jeszcze
 pobrane, a modele nie zostały wytrenowane. Następny etap to notebook
 pozyskania i kontroli danych.
 
-## Środowisko i uruchomienie (Windows PowerShell)
+## Środowisko i uruchomienie
 
-Polecenia wykonuj z katalogu projektu:
+Projekt korzysta z **Pythona 3.12**. Lista bibliotek i ich dokładnych wersji
+znajduje się w [requirements.txt](requirements.txt). Conda ani mamba nie są
+wymagane. Wersje zapisano na podstawie istniejącego środowiska projektu;
+instalacja przez pip w świeżym środowisku nie została jeszcze zweryfikowana.
 
-```powershell
-mamba env create -f environment.yml
-mamba activate person-detection
-```
+### Instalacja przez pip
 
-Środowisko projektu: `person-detection`, Python 3.12, pakiety z conda-forge.
-Lista zależności znajduje się w `environment.yml`. Środowisko jest tworzone
-w katalogu środowisk Miniforge, poza repozytorium i OneDrive.
+Polecenia wykonuj z katalogu projektu. Zalecane jest osobne środowisko,
+aby zależności projektu nie kolidowały z innymi projektami.
 
-W VS Code otwórz katalog `person-detection` i zainstaluj polecane rozszerzenia
-Python i Jupyter. Naciśnij `Ctrl+Shift+P`, wybierz `Python: Select Interpreter`,
-a następnie środowisko `person-detection`. Jeśli nie pojawi się na liście,
-wybierz `Enter interpreter path` i wskaż
-`C:\Users\radwa\miniforge3\envs\person-detection\python.exe`.
-W notebookach wybierz również to środowisko przez `Select Kernel`.
-
-Jeśli `mamba` nie jest dostępna w terminalu PowerShell, utwórz środowisko
-w Miniforge Prompt albo uruchom z katalogu projektu:
+Windows (PowerShell):
 
 ```powershell
-& "$env:USERPROFILE\miniforge3\condabin\mamba.bat" env create -f environment.yml
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m jupyterlab
 ```
 
-Opcjonalnie JupyterLab można uruchomić poleceniem
-`mamba run -n person-detection jupyter lab`.
-Plik `environment.yml` określa zależności, ale nie blokuje wszystkich wersji.
-Po instalacji dokładny zestaw pakietów na Windows można zapisać poleceniem
-`mamba list -n person-detection --explicit > environment-win-64.lock.txt`.
-Tak utworzony plik pozwala odtworzyć środowisko poleceniem
-`mamba create -n person-detection -f environment-win-64.lock.txt`.
+Linux / macOS (z zainstalowanym Pythonem 3.12):
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m jupyterlab
+```
+
+Nie trzeba aktywować środowiska: polecenia wskazują bezpośrednio jego
+interpreter. W JupyterLab otwórz notebook z katalogu `notebooks/`.
+
+### Notebooki w VS Code
+
+Otwórz katalog projektu i zainstaluj rozszerzenia Python i Jupyter.
+W notebooku wybierz `Select Kernel`, a następnie interpreter ze środowiska
+`.venv` (na Windows: `.venv\Scripts\python.exe`). Możesz użyć także innego
+środowiska z Pythonem 3.12 i bibliotekami z `requirements.txt`.
+
+### Opcjonalnie: conda lub mamba
+
+Plik `environment.yml` pozostaje alternatywą dla osób korzystających
+z conda-forge:
+
+```powershell
+conda env create -f environment.yml
+conda activate person-detection
+python -m jupyterlab
+```
+
+Zamiast `conda` można użyć `mamba`. Plik `environment.yml` nie blokuje
+wersji wszystkich bibliotek, więc sam nie gwarantuje tego samego zestawu
+wersji co `requirements.txt`.
 
 ## Struktura
 

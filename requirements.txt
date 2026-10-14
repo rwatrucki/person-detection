@@ -1,0 +1,13 @@
+# Python 3.12
+# Versions recorded from the local person-detection environment.
+# A fresh pip installation has not yet been verified.
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+seaborn==0.13.2
+PyYAML==6.0.3
+requests==2.34.2
+jupyterlab==4.6.4
+ipykernel==7.4.0
