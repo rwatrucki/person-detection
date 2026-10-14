@@ -1,0 +1,16 @@
+# Parametry będziemy uzupełniać po kontroli danych.
+random_seed: 42
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  figures: outputs/figures
+  tables: outputs/tables
+  models: outputs/models
+dataset:
+  uci_id: 357
+  target: Occupancy
+  datetime_column: date
+  training_file: datatraining.txt
+  test_files:
+    - datatest.txt
+    - datatest2.txt

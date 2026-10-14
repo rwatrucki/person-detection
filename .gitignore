@@ -1,0 +1,20 @@
+# Lokalne środowisko i pliki Pythona
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Dane nie trafiają do repozytorium; zachowujemy instrukcję i katalogi.
+data/**
+!data/README.md
+!data/raw/
+!data/raw/.gitkeep
+!data/processed/
+!data/processed/.gitkeep
+
+# Pliki tymczasowe edytorów i systemu
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
+.env

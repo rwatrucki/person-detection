@@ -1,0 +1,16 @@
+name: person-detection
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - pyyaml
+  - requests
+  - jupyterlab
+  - ipykernel
