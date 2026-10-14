@@ -3,6 +3,7 @@
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+.vscode
 
 # Dane nie trafiają do repozytorium; zachowujemy instrukcję i katalogi.
 data/**
