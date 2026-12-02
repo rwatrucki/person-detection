@@ -13,8 +13,7 @@ Zadanie zostanie potraktowane jako klasyfikacja binarna: obecność lub brak
 osób. Zakres nie obejmuje określania liczby osób ani identyfikacji osób.
 
 Projekt obejmie analizę istniejącego zbioru danych, przygotowanie i porównanie
-modeli oraz eksperymenty z ograniczaniem zestawu czujników. Nie zakłada
-budowy urządzenia pomiarowego ani wdrożenia systemu w rzeczywistym budynku.
+modeli oraz eksperymenty z ograniczaniem zestawu czujników.
 
 ## 2. Cel pracy i pytania badawcze
 
@@ -31,9 +30,8 @@ Pytania badawcze:
 
 ## 3. Dane
 
-Planowane jest wykorzystanie zbioru **Occupancy Detection** z UCI Machine
+Zbiór danych to **Occupancy Detection** z UCI Machine
 Learning Repository (ID 357), wskazanego w dokumentacji projektu.
-Instrukcja pozyskania danych znajduje się w [opisie danych](../data/README.md).
 
 - Zmienna przewidywana: `Occupancy`.
 - Podstawowe zmienne wejściowe: temperatura, wilgotność, światło i CO₂.
@@ -116,10 +114,4 @@ ewentualną nierównowagę klas i różnice między okresami pomiarowymi.
 5. **Wnioski i ograniczenia** — odpowiedzi na pytania badawcze i możliwości dalszych badań.
 6. **Bibliografia**.
 
-## 8. Kwestie do uzgodnienia z prowadzącym
-
-- Czy wymagany „plan pracy” oznacza koncepcję projektu, spis treści czy harmonogram?
-- Czy uczelnia udostępnia obowiązkowy szablon i określa objętość dokumentu?
-- Jaki jest termin oddania planu i gotowej pracy?
-- Czy proponowany zakres modeli i eksperymentów jest wystarczający?
 

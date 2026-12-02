@@ -10,9 +10,10 @@ z zachowaniem użytecznej jakości klasyfikacji.
 
 ## Stan projektu
 
-Przygotowano strukturę projektu i konfigurację. Dane nie zostały jeszcze
-pobrane, a modele nie zostały wytrenowane. Następny etap to notebook
-pozyskania i kontroli danych.
+Pozyskano dane i wykonano ich kontrolę w `notebooks/00_load_data.ipynb`.
+Analiza treningu znajduje się w `notebooks/01_eda.ipynb`: rozkłady klas
+i pomiarów, przebiegi czasowe, korelacje i autokorelacja. Modele nie zostały
+jeszcze wytrenowane. Następny etap to przygotowanie walidacji czasowej.
 
 ## Środowisko i uruchomienie
 
@@ -70,7 +71,7 @@ wersji co `requirements.txt`.
 ## Struktura
 
 - `docs/` — wymagania uczelni i dokumentacja projektu.
-- `data/raw/`, `data/processed/` — dane źródłowe i przetworzone, poza Git.
+- `data/raw/`, `data/extracted/`, `data/processed/` — archiwum, dane rozpakowane i przetworzone, poza Git.
 - `notebooks/` — kolejne etapy analizy, dodawane w miarę realizacji.
 - `src/` — funkcje wielokrotnego użytku, dodawane w miarę realizacji.
 - `outputs/figures/`, `outputs/tables/`, `outputs/models/` — wyniki kodu.
@@ -78,7 +79,7 @@ wersji co `requirements.txt`.
 - `config.yaml` — ścieżki, nazwy plików i ziarno losowości.
 
 Planowana kolejność notebooków:
-1. `00_pozyskanie_danych.ipynb`
+1. `00_load_data.ipynb`
 2. `01_eda.ipynb`
 3. `02_przygotowanie_danych.ipynb`
 4. `03_modelowanie.ipynb`
@@ -103,8 +104,13 @@ i wilgotności, a nie dodatkowym fizycznym czujnikiem.
 
 Używamy względnych ścieżek i ziarna losowości z `config.yaml`.
 Notebooki należy wykonywać od początku w podanej kolejności.
-Instrukcję odtworzenia wyników i podsumowanie rezultatów uzupełnimy
-po wykonaniu eksperymentów. Obecnie nie ma wyników analizy.
+Notebook EDA zapisuje wykresy `outputs/figures/eda_*.png`, tabele
+`outputs/tables/eda_*.csv` oraz `eda_manifest.json` z sumą kontrolną treningu
+i rzeczywistymi wersjami bibliotek. Nie wczytuje zbiorów testowych.
+Wyniki EDA są opisowe; nie ma jeszcze wyników modelowania.
+Notebook EDA zweryfikowano na Pythonie 3.14.0; dokładne wersje tego wykonania
+są w manifeście. Zgodność z deklarowanym środowiskiem Python 3.12
+i `requirements.txt` wymaga jeszcze osobnej weryfikacji.
 
 ## Wykorzystanie AI
 

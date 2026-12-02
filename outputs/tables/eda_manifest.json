@@ -1,0 +1,13 @@
+{
+  "source": "data/extracted/datatraining.txt",
+  "sha256": "b2c4d0ce2b9e4e453c476f7125ef31aeec2d1f5c7f5572d0e80de3df6521ab56",
+  "random_seed": 42,
+  "environment": {
+    "python": "3.14.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "PyYAML": "6.0.4"
+  }
+}
