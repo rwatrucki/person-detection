@@ -61,7 +61,8 @@ braków, będą dopasowywane wyłącznie na części treningowej w potokach mode
 
 Dobór parametrów i zestawów cech zostanie przeprowadzony na zbiorze
 treningowym z walidacją uwzględniającą kolejność czasową pomiarów.
-Dokładny schemat walidacji zostanie ustalony po sprawdzeniu zakresu danych.
+Roboczy schemat walidacji po sprawdzeniu zakresu danych zapisano poniżej
+w ustaleniach przygotowania danych oraz w `config.yaml`.
 Zbiory testowe nie będą wykorzystywane do doboru modeli, parametrów,
 zestawów czujników ani progów klasyfikacji.
 
@@ -86,12 +87,50 @@ osobno dla każdego zbioru testowego.
 | Etap | Zakres działań | Rezultat |
 | --- | --- | --- |
 | 1. Ustalenie zakresu | Omówienie planu, wymagań uczelni i kryteriów oceny | Uzgodniony plan pracy |
-| 2. Pozyskanie danych | Pobranie plików, kontrola struktury i jakości, zapis źródła i sum kontrolnych | Notebook `00_pozyskanie_danych.ipynb` |
+| 2. Pozyskanie danych | Opis projektu, odłożenie testów, kontrola struktury i jakości, zapis źródła i sum kontrolnych | Notebook `00_projekt_i_dane.ipynb` |
 | 3. Analiza danych | Wykresy, rozkłady klas i pomiarów, zależności i przebiegi czasowe | Notebook `01_eda.ipynb` i opis obserwacji |
-| 4. Przygotowanie eksperymentów | Ustalenie walidacji czasowej, potoków i kryterium ograniczenia czujników | Notebook `02_przygotowanie_danych.ipynb` |
+| 4. Przygotowanie eksperymentów | Czyszczenie, braki, wartości odstające, cechy, walidacja czasowa, konstrukcja potoków i audyt wycieku | Notebook `02_feature_engineering.ipynb` |
 | 5. Modelowanie | Porównanie modeli i zestawów czujników na danych treningowych | Notebook `03_modelowanie.ipynb` i tabela wyników walidacji |
 | 6. Ocena końcowa | Ocena wybranych rozwiązań na obu zbiorach testowych, analiza błędów | Notebook `04_wyniki_i_wykresy.ipynb`, tabele i wykresy |
 | 7. Opracowanie pracy | Opis metod i wyników, wnioski, ograniczenia oraz prezentacja | Tekst pracy i prezentacja |
+
+### Ustalenia przygotowania danych (5 grudnia 2026 r.)
+
+Trzy notebooki obejmują przygotowanie danych, bez trenowania klasyfikatorów.
+Wspólny seed (42) jest czytany z `config.yaml`. Funkcje odczytu i przygotowania
+znajdują się w `src/`; każdy notebook działa samodzielnie.
+
+Przyjęto dwa okna walidacji po 2880 kolejnych obserwacji, z przerwą 60 obserwacji
+między częścią uczącą i walidacyjną. Sprawdzono obecność obu klas w każdym oknie.
+Krótki okres i zależności czasowe ograniczają wiarygodność uogólnienia tych wyników.
+Przerwa nie gwarantuje niezależności. EDA objęła cały trening, więc walidacja jest
+etapem rozwoju; dwa oryginalne testy pozostają odłożone do końcowej oceny.
+
+Przygotowano 38 wariantów cech: wszystkie niepuste podzbiory czterech czujników,
+warianty z kalendarzem i dopuszczalne warianty z HumidityRatio. Robocza reguła
+minimalnego zestawu dopuszcza spadek średniego walidacyjnego F1 o 0.02 na skali
+0–1 względem najlepszego wariantu z czterema czujnikami. Przy remisie wybieramy
+wyższe średnie F1, następnie mniejszy rozrzut i nazwę alfabetyczną. Ustawienie
+zapisano przed modelowaniem; nie jest dowodem równoważności ani progiem wdrożenia.
+Liczba czujników jest uproszczeniem kosztu, bo nie mamy cennika urządzeń.
+
+Lista zagadnień otrzymana do projektu i miejsce realizacji:
+
+| Punkt | Zakres | Miejsce i stan |
+| --- | --- | --- |
+| 0 | Konfiguracja, seed, wersje | Początek każdego notebooka i manifesty |
+| 1 | Wczytanie i odłożenie testu | 00, oryginalne dwa testy zarezerwowane przed analizą |
+| 2 | Audyt: profil, braki, duplikaty, reguły | 00 i 01 |
+| 3 | Czyszczenie przez funkcje i `.pipe` | 02 oraz `src/features.py` |
+| 4 | Mechanizm braków i porównanie imputacji | 01–02; brak braków w treningu, ćwiczenie MCAR, średnia i mediana |
+| 5 | Wartości odstające i decyzje | 01–02; IQR opisowo, bez automatycznego usuwania |
+| 6 | Cechy pochodne z uzasadnieniem | 02, kalendarz i HumidityRatio |
+| 7 | ColumnTransformer, selekcja, model w Pipeline | 02: konstrukcja bez fit; uczenie z modelami w etapie 5 |
+| 8 | Porównanie modeli i strojenie | Do wykonania, etap 5 |
+| 9 | Osobny audyt wycieku | 02; kontynuacja przy modelowaniu |
+| 10 | Interpretacja i ważność cech | Do wykonania, etap 5 |
+| 11 | Pierwsza i jedyna końcowa ocena predykcji na testach | Do wykonania, etap 6; po zamrożeniu rozwiązań |
+| 12 | Karta zbioru i wnioski | Karta danych w 00, karta przygotowania w 02; końcowe wnioski po modelowaniu |
 
 ## 6. Oczekiwane rezultaty i ograniczenia
 

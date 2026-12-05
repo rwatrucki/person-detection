@@ -10,10 +10,18 @@ z zachowaniem użytecznej jakości klasyfikacji.
 
 ## Stan projektu
 
-Pozyskano dane i wykonano ich kontrolę w `notebooks/00_load_data.ipynb`.
-Analiza treningu znajduje się w `notebooks/01_eda.ipynb`: rozkłady klas
-i pomiarów, przebiegi czasowe, korelacje i autokorelacja. Modele nie zostały
-jeszcze wytrenowane. Następny etap to przygotowanie walidacji czasowej.
+Przygotowano od nowa trzy notebooki z opisami kroków i wnioskami z obliczeń:
+
+1. [00_projekt_i_dane.ipynb](notebooks/00_projekt_i_dane.ipynb) — opis tematu 18,
+   cele, źródło i słownik danych, odłożenie testów, audyt oraz karta zbioru.
+2. [01_eda.ipynb](notebooks/01_eda.ipynb) — analiza treningu: klasy, rozkłady,
+   czas, braki, wartości odstające, korelacje i autokorelacja.
+3. [02_feature_engineering.ipynb](notebooks/02_feature_engineering.ipynb) —
+   czyszczenie przez `.pipe`, walidacja czasowa, ćwiczenie z imputacji,
+   cechy kalendarzowe, zestawy czujników, konstrukcja Pipeline i audyt wycieku.
+
+Modele nie zostały wytrenowane. Następny etap to ich porównanie i strojenie,
+interpretacja ważności cech oraz końcowa ocena na obu odłożonych testach.
 
 ## Środowisko i uruchomienie
 
@@ -73,15 +81,19 @@ wersji co `requirements.txt`.
 - `docs/` — wymagania uczelni i dokumentacja projektu.
 - `data/raw/`, `data/extracted/`, `data/processed/` — archiwum, dane rozpakowane i przetworzone, poza Git.
 - `notebooks/` — kolejne etapy analizy, dodawane w miarę realizacji.
-- `src/` — funkcje wielokrotnego użytku, dodawane w miarę realizacji.
+- `src/data.py` — konfiguracja, wspólny seed, rozpakowanie i odczyt danych oraz audyt techniczny.
+- `src/features.py` — kroki czyszczenia, tworzenie cech, zestawy czujników, podział czasowy i potoki.
+- `src/reporting.py` — zapis wykresów, tabel i manifestów z wersjami bibliotek.
+- `tests/` — kontrole poprawności odczytu, zależności czujników i ochrony przed wyciekiem.
 - `outputs/figures/`, `outputs/tables/`, `outputs/models/` — wyniki kodu.
 - `praca/` — tekst pracy i prezentacja.
 - `config.yaml` — ścieżki, nazwy plików i ziarno losowości.
 
-Planowana kolejność notebooków:
-1. `00_load_data.ipynb`
+Kolejność notebooków (03 i 04 pozostają planem):
+
+1. `00_projekt_i_dane.ipynb`
 2. `01_eda.ipynb`
-3. `02_przygotowanie_danych.ipynb`
+3. `02_feature_engineering.ipynb`
 4. `03_modelowanie.ipynb`
 5. `04_wyniki_i_wykresy.ipynb`
 
@@ -91,7 +103,10 @@ Occupancy Detection, UCI ID 357, autor Luis Candanedo, CC BY 4.0.
 Źródło i instrukcja pobrania: [data/README.md](data/README.md).
 
 Zachowujemy oryginalny trening i dwa zbiory testowe. Walidacja wewnątrz
-treningu będzie czasowa. Transformacje uczone z danych będą dopasowywane
+treningu jest czasowa: dwa późniejsze okna po 2880 pomiarów, z przerwą 60 pomiarów.
+Każda część ucząca i walidacyjna zawiera obie klasy. To roboczy schemat dla
+krótkiego szeregu, a nie gwarancja niezależności obserwacji.
+Transformacje uczone z danych będą dopasowywane
 w potokach wyłącznie na części treningowej. Zbiory testowe nie służą
 doborowi modeli, cech ani progów.
 
@@ -100,17 +115,40 @@ drzewo decyzyjne i las losowy. Plan metryk: recall, precision, F1
 i balanced accuracy. HumidityRatio jest cechą pochodną temperatury
 i wilgotności, a nie dodatkowym fizycznym czujnikiem.
 
+Przygotowano 15 niepustych podzbiorów czterech czujników oraz warianty z kalendarzem
+i dopuszczalnym HumidityRatio: łącznie 38 zestawów cech. Reguła wyboru najmniejszego
+zestawu dopuszcza spadek średniego walidacyjnego F1 o 0.02 względem najlepszego
+wariantu z czterema czujnikami. To umowna tolerancja, zapisana przed modelowaniem
+w `config.yaml`. Bez cen urządzeń liczba czujników jest jedynie uproszczeniem kosztu.
+
 ## Odtwarzalność
 
 Używamy względnych ścieżek i ziarna losowości z `config.yaml`.
-Notebooki należy wykonywać od początku w podanej kolejności.
-Notebook EDA zapisuje wykresy `outputs/figures/eda_*.png`, tabele
-`outputs/tables/eda_*.csv` oraz `eda_manifest.json` z sumą kontrolną treningu
-i rzeczywistymi wersjami bibliotek. Nie wczytuje zbiorów testowych.
-Wyniki EDA są opisowe; nie ma jeszcze wyników modelowania.
-Notebook EDA zweryfikowano na Pythonie 3.14.0; dokładne wersje tego wykonania
-są w manifeście. Zgodność z deklarowanym środowiskiem Python 3.12
-i `requirements.txt` wymaga jeszcze osobnej weryfikacji.
+Notebooki najlepiej czytać w podanej kolejności, ale każdy uruchamia się
+samodzielnie od początku, bez `%run` poprzedniego notebooka.
+Seed ustawia wspólna funkcja `set_seed()`; modelom należy przekazać `random_state=SEED`.
+Notebook 00 wykonuje techniczny audyt wszystkich plików, bez analizy rozkładów testów.
+EDA i feature engineering odczytują wyłącznie trening.
+
+Wykresy zapisują się w `outputs/figures/`, tabele i manifesty w `outputs/tables/`.
+Manifesty `dane_manifest.json`, `eda_manifest.json` i `fe_manifest.json` zawierają
+sumy SHA-256 źródeł, seed, konfigurację i rzeczywiste wersje bibliotek.
+Notebook 02 zapisuje nieskalowane cechy w `data/processed/train_features.csv`,
+listę wariantów w `feature_sets.json` i granice walidacji w `validation_folds.csv`.
+Do modelu wybieramy wyłącznie kolumny określone przez dany wariant, bez daty,
+ID i etykiety. Skalowanie oraz imputacja mają być uczone wewnątrz każdego folda.
+
+Wszystkie trzy notebooki wykonano od początku w osobnych kernelach na Pythonie
+3.12.15 w istniejącym środowisku projektu. Przeszło 11 testów funkcji pomocniczych
+oraz kontrole zapisu i ponownego odczytu cech. Wersje użytych bibliotek są
+w manifestach; instalacja `requirements.txt` w świeżym środowisku pozostaje
+niezweryfikowana.
+
+Testy funkcji pomocniczych można uruchomić z katalogu projektu:
+
+```powershell
+python -m unittest discover -s tests -v
+```
 
 ## Wykorzystanie AI
 
