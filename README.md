@@ -10,18 +10,21 @@ z zachowaniem użytecznej jakości klasyfikacji.
 
 ## Stan projektu
 
-Przygotowano od nowa trzy notebooki z opisami kroków i wnioskami z obliczeń:
+Lista 0–12 od prowadzącego jest checklistą kompletności, nie listą 13 plików.
+Grupujemy ją w pięciu notebookach, zgodnie ze wzorcową strukturą w opisie pracy:
 
-1. [00_projekt_i_dane.ipynb](notebooks/00_projekt_i_dane.ipynb) — opis tematu 18,
-   cele, źródło i słownik danych, odłożenie testów, audyt oraz karta zbioru.
-2. [01_eda.ipynb](notebooks/01_eda.ipynb) — analiza treningu: klasy, rozkłady,
-   czas, braki, wartości odstające, korelacje i autokorelacja.
-3. [02_feature_engineering.ipynb](notebooks/02_feature_engineering.ipynb) —
-   czyszczenie przez `.pipe`, walidacja czasowa, ćwiczenie z imputacji,
-   cechy kalendarzowe, zestawy czujników, konstrukcja Pipeline i audyt wycieku.
+| Notebook | Zakres | Stan |
+| --- | --- | --- |
+| [00_projekt_i_dane](notebooks/00_projekt_i_dane.ipynb) | Konfiguracja, odłożenie testów, audyt techniczny, karta zbioru i diagram | Przygotowanie wykonane |
+| [01_eda](notebooks/01_eda.ipynb) | EDA i audyt treningu, w tym zależności czasowe | Wykonane |
+| [02_przygotowanie_danych](notebooks/02_przygotowanie_danych.ipynb) | Czyszczenie, braki, wartości odstające i cechy | Przygotowanie wykonane |
+| [03_modelowanie](notebooks/03_modelowanie.ipynb) | Walidacja, Pipeline, selekcja, modele, strojenie i audyt wycieku | Walidacja i demonstracje gotowe; eksperymenty są szablonem |
+| [04_wyniki_i_wykresy](notebooks/04_wyniki_i_wykresy.ipynb) | Interpretacja, koszt, dwa testy, błędy i wnioski | Szablon |
 
-Modele nie zostały wytrenowane. Następny etap to ich porównanie i strojenie,
-interpretacja ważności cech oraz końcowa ocena na obu odłożonych testach.
+Dokładna [checklista 0–12, wymagania PDF i układ tekstu](docs/plan_pracy.md)
+rozróżniają wykonany kod, częściowe przygotowanie i przyszłe wyniki.
+Szablony mają puste tabele, nie fikcyjne metryki. Uruchomienie obecnej wersji
+03–04 nie uczy klasyfikatorów ani nie ocenia predykcji na testach.
 
 ## Środowisko i uruchomienie
 
@@ -80,22 +83,23 @@ wersji co `requirements.txt`.
 
 - `docs/` — wymagania uczelni i dokumentacja projektu.
 - `data/raw/`, `data/extracted/`, `data/processed/` — archiwum, dane rozpakowane i przetworzone, poza Git.
-- `notebooks/` — kolejne etapy analizy, dodawane w miarę realizacji.
+- `notebooks/` — pięć etapów 00–04, z oznaczeniem wykonanych części i szablonów.
 - `src/data.py` — konfiguracja, wspólny seed, rozpakowanie i odczyt danych oraz audyt techniczny.
-- `src/features.py` — kroki czyszczenia, tworzenie cech, zestawy czujników, podział czasowy i potoki.
+- `src/features.py` — kroki czyszczenia, tworzenie cech i zestawy czujników.
+- `src/models.py` — podział czasowy, potoki i niedopasowane szablony czterech modeli.
+- `src/evaluation.py` — schematy przyszłych tabel walidacji, testów i ważności.
+- `src/notebook_setup.py` — wspólny seed, prezentacja wersji i ustawienia notebooków.
 - `src/reporting.py` — zapis wykresów, tabel i manifestów z wersjami bibliotek.
 - `tests/` — kontrole poprawności odczytu, zależności czujników i ochrony przed wyciekiem.
 - `outputs/figures/`, `outputs/tables/`, `outputs/models/` — wyniki kodu.
 - `praca/` — tekst pracy i prezentacja.
 - `config.yaml` — ścieżki, nazwy plików i ziarno losowości.
 
-Kolejność notebooków (03 i 04 pozostają planem):
-
-1. `00_projekt_i_dane.ipynb`
-2. `01_eda.ipynb`
-3. `02_feature_engineering.ipynb`
-4. `03_modelowanie.ipynb`
-5. `04_wyniki_i_wykresy.ipynb`
+Kolejność wykonania: `00` → `01` → `02` → `03` → `04`.
+Pełne nazwy i zakresy są w tabeli powyżej. Dawny `02_feature_engineering.ipynb`
+został zastąpiony `02_przygotowanie_danych.ipynb`. Jego walidację, demonstrację
+skalowania i konstrukcję potoków przeniesiono do 03. Obsługa zapisu wyników
+znajduje się w `src/reporting.py`; usunięto zduplikowany moduł `src/outputs.py`.
 
 ## Dane i metodyka
 
@@ -134,15 +138,16 @@ Wykresy zapisują się w `outputs/figures/`, tabele i manifesty w `outputs/table
 Manifesty `dane_manifest.json`, `eda_manifest.json` i `fe_manifest.json` zawierają
 sumy SHA-256 źródeł, seed, konfigurację i rzeczywiste wersje bibliotek.
 Notebook 02 zapisuje nieskalowane cechy w `data/processed/train_features.csv`,
-listę wariantów w `feature_sets.json` i granice walidacji w `validation_folds.csv`.
+listę wariantów w `feature_sets.json`. Notebook 03 zapisuje granice walidacji
+w `validation_folds.csv` i manifest przygotowania `modelowanie_przygotowanie_manifest.json`.
+Szablony nie zapisują pustych tabel pod nazwami sugerującymi gotowe wyniki modeli.
 Do modelu wybieramy wyłącznie kolumny określone przez dany wariant, bez daty,
 ID i etykiety. Skalowanie oraz imputacja mają być uczone wewnątrz każdego folda.
 
-Wszystkie trzy notebooki wykonano od początku w osobnych kernelach na Pythonie
-3.12.15 w istniejącym środowisku projektu. Przeszło 11 testów funkcji pomocniczych
-oraz kontrole zapisu i ponownego odczytu cech. Wersje użytych bibliotek są
-w manifestach; instalacja `requirements.txt` w świeżym środowisku pozostaje
-niezweryfikowana.
+Notebooki sprawdzamy od początku w osobnych kernelach Pythona 3.12 w istniejącym
+środowisku projektu. To kontrola kodu przygotowania i bezpiecznego wykonania szablonów,
+nie wykonanie modelowania ani potwierdzenie odtwarzalności w świeżym środowisku.
+Instalacja `requirements.txt` od zera pozostaje do weryfikacji przed oddaniem.
 
 Testy funkcji pomocniczych można uruchomić z katalogu projektu:
 

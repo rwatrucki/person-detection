@@ -9,6 +9,7 @@ tmp
 # Dane nie trafiają do repozytorium; zachowujemy instrukcję i katalogi.
 data/**
 !data/README.md
+!data/.gitignore
 !data/raw/
 !data/raw/.gitkeep
 !data/processed/

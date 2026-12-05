@@ -1,0 +1,4 @@
+﻿zbior,plik,rola
+train,datatraining.txt,"EDA, cechy i walidacja czasowa"
+test_1,datatest.txt,odłożony do oceny końcowej
+test_2,datatest2.txt,odłożony do oceny końcowej

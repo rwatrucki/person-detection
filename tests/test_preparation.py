@@ -10,8 +10,8 @@ import pandas as pd
 from sklearn.linear_model import LogisticRegression
 
 from src.data import MEASUREMENTS, load_config, load_dataset, load_training_data, set_seed
-from src.features import (CALENDAR_FEATURES, clean_data, feature_sets, make_features,
-                          make_model_pipeline, make_preprocessor, make_time_cv)
+from src.features import CALENDAR_FEATURES, clean_data, feature_sets, make_features
+from src.models import make_model_pipeline, make_preprocessor, make_time_cv
 
 
 class PreparationTests(unittest.TestCase):

@@ -25,6 +25,7 @@ Sumy SHA-256 plików są zapisywane w `outputs/tables/dane_manifest.json`.
 Data pierwotnego pobrania obecnego archiwum nie została zapisana.
 Nie utożsamiamy jej z datą uruchomienia notebooka ani czasem modyfikacji pliku.
 
-Notebook 02 tworzy `train_features.csv`, `feature_sets.json` i `validation_folds.csv`
-w `processed/`. Są to cechy bez skalowania uczonego na całym zbiorze.
+Notebook 02 (`02_przygotowanie_danych.ipynb`) tworzy `train_features.csv`
+i `feature_sets.json` w `processed/`. Są to cechy bez skalowania uczonego na całym zbiorze.
+Granice `validation_folds.csv` zapisuje 03.
 EDA i feature engineering nie używają testów do wyboru cech lub ustawień.

@@ -1,18 +1,11 @@
-"""Cechy i przygotowanie walidacji do późniejszego porównania modeli."""
+"""Czyszczenie danych i tworzenie cech do późniejszego porównania modeli."""
 
 from itertools import combinations
 
 import numpy as np
 import pandas as pd
-from sklearn.base import clone
-from sklearn.compose import ColumnTransformer
-from sklearn.impute import SimpleImputer
-from sklearn.model_selection import TimeSeriesSplit
-from sklearn.pipeline import Pipeline
-from sklearn.preprocessing import StandardScaler
-from sklearn.feature_selection import VarianceThreshold
 
-from src.data import SENSORS, load_config
+from src.data import SENSORS
 
 CALENDAR_FEATURES = ["hour_sin", "hour_cos", "weekday_sin", "weekday_cos", "is_weekend"]
 
@@ -84,41 +77,3 @@ def feature_sets() -> dict[str, dict]:
                                       "humidity_ratio": ratio, "calendar": calendar,
                                       "columns": columns}
     return variants
-
-
-def make_time_cv() -> TimeSeriesSplit:
-    """Te same granice czasowe dla wszystkich modeli i zestawów cech."""
-    config = load_config()["validation"]
-    return TimeSeriesSplit(n_splits=config["n_splits"],
-                           test_size=config["test_size"], gap=config["gap"])
-
-
-def make_preprocessor(scale: bool = True) -> Pipeline:
-    """Nowy, niedopasowany potok. Fit tylko na treningu danego folda.
-
-    Docelowo potok powinien być częścią Pipeline zakończonego klasyfikatorem.
-    Drzewa i las nie wymagają skalowania: dla nich scale=False.
-    """
-    steps = [("imputer", SimpleImputer(strategy="median", keep_empty_features=True))]
-    if scale:
-        steps.append(("scaler", StandardScaler()))
-    return Pipeline(steps).set_output(transform="pandas")
-
-
-def make_model_pipeline(columns, model, scale=True, remove_constant=False) -> Pipeline:
-    """Gotowy schemat do następnego etapu; samo utworzenie nie uczy modelu.
-
-    Kolumny wybiera ColumnTransformer. Opcjonalna selekcja stałych cech jest
-    uczona wewnątrz folda; domyślnie wyłączona, bo krótki okres może nie
-    zawierać np. weekendu. Estymator musi już mieć ustawiony wspólny seed.
-    """
-    forbidden = {"Occupancy", "date", "row_id"}.intersection(columns)
-    if forbidden:
-        raise ValueError(f"Niedozwolone cechy modelu: {sorted(forbidden)}")
-    transformer = ColumnTransformer(
-        [("numeric", make_preprocessor(scale), list(columns))],
-        remainder="drop", verbose_feature_names_out=False,
-    ).set_output(transform="pandas")
-    selector = VarianceThreshold() if remove_constant else "passthrough"
-    return Pipeline([("preparation", transformer), ("selection", selector),
-                     ("model", clone(model))])

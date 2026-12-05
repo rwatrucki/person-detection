@@ -1,0 +1,8 @@
+# Dane pozostają lokalne; wersjonujemy tylko instrukcję i puste katalogi.
+*
+!.gitignore
+!README.md
+!raw/
+!processed/
+!raw/.gitkeep
+!processed/.gitkeep
