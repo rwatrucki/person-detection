@@ -1,17 +1,16 @@
-# Detekcja obecności osób na podstawie czujników środowiskowych
+# Temat Pracy Dyplomowej
 
-Projekt pracy końcowej ze studiów podyplomowych Data Science — temat 18.
+Temat 18: Detekcja obecności osób na podstawie czujników środowiskowych
 
-## Cel
+## Cele
 
-Porównanie modeli wykrywających obecność osób na podstawie temperatury,
-wilgotności, światła i CO₂ oraz wskazanie minimalnego zestawu czujników
-z zachowaniem użytecznej jakości klasyfikacji.
+1. Porównanie modeli wykrywających obecność osób na podstawie temperatury,
+wilgotności, światła i CO₂
+
+2. Wskazanie minimalnego zestawu czujników z zachowaniem użytecznej jakości klasyfikacji.
 
 ## Stan projektu
 
-Lista 0–12 od prowadzącego jest checklistą kompletności, nie listą 13 plików.
-Grupujemy ją w pięciu notebookach, zgodnie ze wzorcową strukturą w opisie pracy:
 
 | Notebook | Zakres | Stan |
 | --- | --- | --- |
@@ -21,17 +20,11 @@ Grupujemy ją w pięciu notebookach, zgodnie ze wzorcową strukturą w opisie pr
 | [03_modelowanie](notebooks/03_modelowanie.ipynb) | Walidacja, Pipeline, selekcja, modele, strojenie i audyt wycieku | Walidacja i demonstracje gotowe; eksperymenty są szablonem |
 | [04_wyniki_i_wykresy](notebooks/04_wyniki_i_wykresy.ipynb) | Interpretacja, koszt, dwa testy, błędy i wnioski | Szablon |
 
-Dokładna [checklista 0–12, wymagania PDF i układ tekstu](docs/plan_pracy.md)
-rozróżniają wykonany kod, częściowe przygotowanie i przyszłe wyniki.
-Szablony mają puste tabele, nie fikcyjne metryki. Uruchomienie obecnej wersji
-03–04 nie uczy klasyfikatorów ani nie ocenia predykcji na testach.
 
 ## Środowisko i uruchomienie
 
 Projekt korzysta z **Pythona 3.12**. Lista bibliotek i ich dokładnych wersji
-znajduje się w [requirements.txt](requirements.txt). Conda ani mamba nie są
-wymagane. Wersje zapisano na podstawie istniejącego środowiska projektu;
-instalacja przez pip w świeżym środowisku nie została jeszcze zweryfikowana.
+znajduje się w [requirements.txt](requirements.txt).
 
 ### Instalacja przez pip
 
