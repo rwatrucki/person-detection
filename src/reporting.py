@@ -2,9 +2,12 @@
 
 import json
 import platform
+from datetime import datetime, timezone
 from importlib.metadata import version
 
 import matplotlib.pyplot as plt
+import pandas as pd
+from IPython.display import display
 
 from src.data import PROJECT_ROOT, dataset_files, ensure_dataset, file_sha256, load_config
 
@@ -15,16 +18,38 @@ def output_dir(kind: str):
     return path
 
 
-def save_table(table, name: str):
-    path = output_dir("tables") / f"{name}.csv"
-    table.to_csv(path, encoding="utf-8-sig")
+def save_table(table, name: str, index=True, kind="tables", **csv_options):
+    path = output_dir(kind) / f"{name}.csv"
+    table.to_csv(path, encoding="utf-8-sig", index=index, **csv_options)
     return path
 
 
-def save_figure(fig, name: str):
+def show_table(table, name=None, index=True, rows=None):
+    """Pokaż tabelę; opcjonalnie zapisz całość, także gdy pokazujesz tylko początek."""
+    display(table if rows is None else table.head(rows))
+    return save_table(table, name, index=index) if name else None
+
+
+def read_table(name, **kwargs):
+    return pd.read_csv(output_dir("tables") / f"{name}.csv", **kwargs)
+
+
+def save_json(value, name, kind="tables"):
+    path = output_dir(kind) / f"{name}.json"
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf-8")
+    return path
+
+
+def read_json(name, kind="tables"):
+    return json.loads((output_dir(kind) / f"{name}.json").read_text(encoding="utf-8"))
+
+
+def save_figure(fig, name: str, show=True):
     path = output_dir("figures") / f"{name}.png"
-    fig.savefig(path, dpi=140, bbox_inches="tight")
-    plt.show()
+    fig.savefig(path, dpi=180, bbox_inches="tight")
+    fig.savefig(path.with_suffix(".svg"), bbox_inches="tight")
+    if show:
+        plt.show()
     plt.close(fig)
     return path
 
@@ -36,6 +61,7 @@ def write_manifest(name: str, splits=("train",), extra=None):
         "source_url": "https://archive.ics.uci.edu/dataset/357/occupancy+detection",
         "source_doi": "10.24432/C5X01N",
         "random_seed": load_config()["random_seed"],
+        "created_at_utc": datetime.now(timezone.utc).isoformat(),
         "files": {split: {"path": str((folder / dataset_files()[split]).relative_to(PROJECT_ROOT)),
                           "sha256": file_sha256(folder / dataset_files()[split])}
                   for split in splits},

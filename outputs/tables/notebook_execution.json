@@ -1,0 +1,63 @@
+{
+  "python": "3.12.16 (main, Dec  1 2026, 16:01:46) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "C:\\Users\\radwa\\OneDrive\\work\\data_science\\dyplom\\person-detection\\.venv\\Scripts\\python.exe",
+  "separate_kernels": true,
+  "notebooks": [
+    {
+      "notebook": "00_projekt_i_dane.ipynb",
+      "sha256": "2d71e84ab4544906b949a48668ea8b516527986dedd7ddf22616d6df900d02c6",
+      "code_cells": 6,
+      "seconds": 15.29,
+      "status": "OK"
+    },
+    {
+      "notebook": "01_eda.ipynb",
+      "sha256": "4651da306cf022ba455dc401c19fabb756048b332cfb62267842af1705894a31",
+      "code_cells": 9,
+      "seconds": 19.04,
+      "status": "OK"
+    },
+    {
+      "notebook": "02_czyszczenie_i_braki.ipynb",
+      "sha256": "6689f93ae4d47e7a76cdf9f66be3c49a7a878d5b45935ecd6a30cfdb8cda6a6f",
+      "code_cells": 5,
+      "seconds": 8.27,
+      "status": "OK"
+    },
+    {
+      "notebook": "03_tworzenie_cech.ipynb",
+      "sha256": "c8dce3186d2c0c63fca3f09bffd4421ab719d833b0eaf27867931161b04e9cfa",
+      "code_cells": 5,
+      "seconds": 8.23,
+      "status": "OK"
+    },
+    {
+      "notebook": "04_podzial_czasowy_i_potoki.ipynb",
+      "sha256": "71e7b1d22b7a481467133254eda6e25403a24ce767fd201bb8341f24d833f9b5",
+      "code_cells": 6,
+      "seconds": 8.74,
+      "status": "OK"
+    },
+    {
+      "notebook": "05_porownanie_modeli.ipynb",
+      "sha256": "4d3f0ff241fed6c151646c703ff1c01d6e2f231a16de5567a30ce398f7687117",
+      "code_cells": 8,
+      "seconds": 11.39,
+      "status": "OK"
+    },
+    {
+      "notebook": "06_interpretacja.ipynb",
+      "sha256": "3b92fb191228d3e4d9c0974d981fe7ff6c16467766c5166260a88f918e93afbb",
+      "code_cells": 5,
+      "seconds": 15.03,
+      "status": "OK"
+    },
+    {
+      "notebook": "07_ocena_koncowa_i_wnioski.ipynb",
+      "sha256": "0ed0980c082c0f59d89766399c994f886dad408eaecdd76e9f816203a177557d",
+      "code_cells": 9,
+      "seconds": 15.43,
+      "status": "OK"
+    }
+  ]
+}

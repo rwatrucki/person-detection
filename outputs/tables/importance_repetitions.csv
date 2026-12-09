@@ -1,0 +1,561 @@
+﻿solution,model,podzial,cecha_lub_grupa,kolumny,powtorzenie,f1_przed,f1_po,spadek_f1
+logistic_regression_full,logistic_regression,1,Temperature,"[""Temperature""]",1,0.9845837615621789,0.8807339449541285,0.10384981660805037
+logistic_regression_full,logistic_regression,1,Temperature,"[""Temperature""]",2,0.9845837615621789,0.8851851851851852,0.09939857637699367
+logistic_regression_full,logistic_regression,1,Temperature,"[""Temperature""]",3,0.9845837615621789,0.8903345724907064,0.0942491890714725
+logistic_regression_full,logistic_regression,1,Temperature,"[""Temperature""]",4,0.9845837615621789,0.8815426997245179,0.10304106183766093
+logistic_regression_full,logistic_regression,1,Temperature,"[""Temperature""]",5,0.9845837615621789,0.8878591288229842,0.09672463273919463
+logistic_regression_full,logistic_regression,1,Temperature,"[""Temperature""]",6,0.9845837615621789,0.8946877912395154,0.0898959703226635
+logistic_regression_full,logistic_regression,1,Temperature,"[""Temperature""]",7,0.9845837615621789,0.8813247470101196,0.10325901455205921
+logistic_regression_full,logistic_regression,1,Temperature,"[""Temperature""]",8,0.9845837615621789,0.8740875912408759,0.11049617032130299
+logistic_regression_full,logistic_regression,1,Temperature,"[""Temperature""]",9,0.9845837615621789,0.8775137111517367,0.10707005041044215
+logistic_regression_full,logistic_regression,1,Temperature,"[""Temperature""]",10,0.9845837615621789,0.8799266727772685,0.10465708878491031
+logistic_regression_full,logistic_regression,1,Humidity,"[""Humidity""]",1,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,Humidity,"[""Humidity""]",2,0.9845837615621789,0.9835728952772074,0.00101086628497149
+logistic_regression_full,logistic_regression,1,Humidity,"[""Humidity""]",3,0.9845837615621789,0.9835728952772074,0.00101086628497149
+logistic_regression_full,logistic_regression,1,Humidity,"[""Humidity""]",4,0.9845837615621789,0.9835728952772074,0.00101086628497149
+logistic_regression_full,logistic_regression,1,Humidity,"[""Humidity""]",5,0.9845837615621789,0.9835728952772074,0.00101086628497149
+logistic_regression_full,logistic_regression,1,Humidity,"[""Humidity""]",6,0.9845837615621789,0.9835728952772074,0.00101086628497149
+logistic_regression_full,logistic_regression,1,Humidity,"[""Humidity""]",7,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,Humidity,"[""Humidity""]",8,0.9845837615621789,0.9835728952772074,0.00101086628497149
+logistic_regression_full,logistic_regression,1,Humidity,"[""Humidity""]",9,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,Humidity,"[""Humidity""]",10,0.9845837615621789,0.9835728952772074,0.00101086628497149
+logistic_regression_full,logistic_regression,1,Light,"[""Light""]",1,0.9845837615621789,0.18164794007490637,0.8029358214872725
+logistic_regression_full,logistic_regression,1,Light,"[""Light""]",2,0.9845837615621789,0.1691449814126394,0.8154387801495395
+logistic_regression_full,logistic_regression,1,Light,"[""Light""]",3,0.9845837615621789,0.19575253924284394,0.7888312223193349
+logistic_regression_full,logistic_regression,1,Light,"[""Light""]",4,0.9845837615621789,0.20018365472910926,0.7844001068330696
+logistic_regression_full,logistic_regression,1,Light,"[""Light""]",5,0.9845837615621789,0.21091581868640147,0.7736679428757773
+logistic_regression_full,logistic_regression,1,Light,"[""Light""]",6,0.9845837615621789,0.1900369003690037,0.7945468611931752
+logistic_regression_full,logistic_regression,1,Light,"[""Light""]",7,0.9845837615621789,0.17383348581884722,0.8107502757433316
+logistic_regression_full,logistic_regression,1,Light,"[""Light""]",8,0.9845837615621789,0.18012999071494892,0.8044537708472299
+logistic_regression_full,logistic_regression,1,Light,"[""Light""]",9,0.9845837615621789,0.2102325581395349,0.774351203422644
+logistic_regression_full,logistic_regression,1,Light,"[""Light""]",10,0.9845837615621789,0.17893755824790308,0.8056462033142757
+logistic_regression_full,logistic_regression,1,CO2,"[""CO2""]",1,0.9845837615621789,0.6888633754305397,0.2957203861316392
+logistic_regression_full,logistic_regression,1,CO2,"[""CO2""]",2,0.9845837615621789,0.6659142212189616,0.31866954034321726
+logistic_regression_full,logistic_regression,1,CO2,"[""CO2""]",3,0.9845837615621789,0.6905829596412556,0.29400080192092326
+logistic_regression_full,logistic_regression,1,CO2,"[""CO2""]",4,0.9845837615621789,0.6938325991189427,0.2907511624432362
+logistic_regression_full,logistic_regression,1,CO2,"[""CO2""]",5,0.9845837615621789,0.7034178610804851,0.28116590048169376
+logistic_regression_full,logistic_regression,1,CO2,"[""CO2""]",6,0.9845837615621789,0.7026431718061674,0.28194058975601144
+logistic_regression_full,logistic_regression,1,CO2,"[""CO2""]",7,0.9845837615621789,0.6875699888017918,0.2970137727603871
+logistic_regression_full,logistic_regression,1,CO2,"[""CO2""]",8,0.9845837615621789,0.6881243063263041,0.2964594552358748
+logistic_regression_full,logistic_regression,1,CO2,"[""CO2""]",9,0.9845837615621789,0.6945054945054945,0.2900782670566844
+logistic_regression_full,logistic_regression,1,CO2,"[""CO2""]",10,0.9845837615621789,0.6848072562358276,0.29977650532635125
+logistic_regression_full,logistic_regression,1,hour_sin,"[""hour_sin""]",1,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_sin,"[""hour_sin""]",2,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_sin,"[""hour_sin""]",3,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_sin,"[""hour_sin""]",4,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_sin,"[""hour_sin""]",5,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_sin,"[""hour_sin""]",6,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_sin,"[""hour_sin""]",7,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_sin,"[""hour_sin""]",8,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_sin,"[""hour_sin""]",9,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_sin,"[""hour_sin""]",10,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_cos,"[""hour_cos""]",1,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_cos,"[""hour_cos""]",2,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_cos,"[""hour_cos""]",3,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_cos,"[""hour_cos""]",4,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_cos,"[""hour_cos""]",5,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_cos,"[""hour_cos""]",6,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_cos,"[""hour_cos""]",7,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_cos,"[""hour_cos""]",8,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_cos,"[""hour_cos""]",9,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,hour_cos,"[""hour_cos""]",10,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,weekday_sin,"[""weekday_sin""]",1,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,weekday_sin,"[""weekday_sin""]",2,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,weekday_sin,"[""weekday_sin""]",3,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,weekday_sin,"[""weekday_sin""]",4,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,weekday_sin,"[""weekday_sin""]",5,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,weekday_sin,"[""weekday_sin""]",6,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,weekday_sin,"[""weekday_sin""]",7,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,weekday_sin,"[""weekday_sin""]",8,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,weekday_sin,"[""weekday_sin""]",9,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,weekday_sin,"[""weekday_sin""]",10,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,weekday_cos,"[""weekday_cos""]",1,0.9845837615621789,0.96579476861167,0.018788992950508843
+logistic_regression_full,logistic_regression,1,weekday_cos,"[""weekday_cos""]",2,0.9845837615621789,0.9619238476953907,0.022659913866788117
+logistic_regression_full,logistic_regression,1,weekday_cos,"[""weekday_cos""]",3,0.9845837615621789,0.9686552072800809,0.01592855428209794
+logistic_regression_full,logistic_regression,1,weekday_cos,"[""weekday_cos""]",4,0.9845837615621789,0.964824120603015,0.019759640959163827
+logistic_regression_full,logistic_regression,1,weekday_cos,"[""weekday_cos""]",5,0.9845837615621789,0.9716024340770791,0.012981327485099725
+logistic_regression_full,logistic_regression,1,weekday_cos,"[""weekday_cos""]",6,0.9845837615621789,0.9716024340770791,0.012981327485099725
+logistic_regression_full,logistic_regression,1,weekday_cos,"[""weekday_cos""]",7,0.9845837615621789,0.9696356275303644,0.014948134031814497
+logistic_regression_full,logistic_regression,1,weekday_cos,"[""weekday_cos""]",8,0.9845837615621789,0.967741935483871,0.016841826078307864
+logistic_regression_full,logistic_regression,1,weekday_cos,"[""weekday_cos""]",9,0.9845837615621789,0.9706180344478217,0.013965727114357174
+logistic_regression_full,logistic_regression,1,weekday_cos,"[""weekday_cos""]",10,0.9845837615621789,0.975609756097561,0.008974005464617907
+logistic_regression_full,logistic_regression,1,is_weekend,"[""is_weekend""]",1,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,is_weekend,"[""is_weekend""]",2,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,is_weekend,"[""is_weekend""]",3,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,is_weekend,"[""is_weekend""]",4,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,is_weekend,"[""is_weekend""]",5,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,is_weekend,"[""is_weekend""]",6,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,is_weekend,"[""is_weekend""]",7,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,is_weekend,"[""is_weekend""]",8,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,is_weekend,"[""is_weekend""]",9,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,is_weekend,"[""is_weekend""]",10,0.9845837615621789,0.9845837615621789,0.0
+logistic_regression_full,logistic_regression,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",1,0.9845837615621789,0.8921933085501859,0.092390453011993
+logistic_regression_full,logistic_regression,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",2,0.9845837615621789,0.8953271028037383,0.08925665875844058
+logistic_regression_full,logistic_regression,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",3,0.9845837615621789,0.8944911297852475,0.09009263177693139
+logistic_regression_full,logistic_regression,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",4,0.9845837615621789,0.897196261682243,0.08738749987993588
+logistic_regression_full,logistic_regression,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",5,0.9845837615621789,0.8995305164319248,0.08505324513025403
+logistic_regression_full,logistic_regression,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",6,0.9845837615621789,0.9056603773584906,0.07892338420368827
+logistic_regression_full,logistic_regression,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",7,0.9845837615621789,0.8944911297852475,0.09009263177693139
+logistic_regression_full,logistic_regression,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",8,0.9845837615621789,0.8905380333951762,0.09404572816700263
+logistic_regression_full,logistic_regression,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",9,0.9845837615621789,0.8905380333951762,0.09404572816700263
+logistic_regression_full,logistic_regression,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",10,0.9845837615621789,0.8905380333951762,0.09404572816700263
+logistic_regression_full,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",1,0.9845837615621789,0.9552238805970149,0.029359880965163954
+logistic_regression_full,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",2,0.9845837615621789,0.9571286141575274,0.027455147404651492
+logistic_regression_full,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",3,0.9845837615621789,0.9628140703517588,0.02176969121042005
+logistic_regression_full,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",4,0.9845837615621789,0.9590409590409591,0.025542802521219765
+logistic_regression_full,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",5,0.9845837615621789,0.9618473895582329,0.02273637200394596
+logistic_regression_full,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",6,0.9845837615621789,0.9676767676767677,0.01690699388541117
+logistic_regression_full,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",7,0.9845837615621789,0.9618473895582329,0.02273637200394596
+logistic_regression_full,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",8,0.9845837615621789,0.960960960960961,0.023622800601217908
+logistic_regression_full,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",9,0.9845837615621789,0.9618473895582329,0.02273637200394596
+logistic_regression_full,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",10,0.9845837615621789,0.964824120603015,0.019759640959163827
+logistic_regression_full,logistic_regression,2,Temperature,"[""Temperature""]",1,0.949740034662045,0.9360967184801382,0.01364331618190684
+logistic_regression_full,logistic_regression,2,Temperature,"[""Temperature""]",2,0.949740034662045,0.9412780656303973,0.008461969031647754
+logistic_regression_full,logistic_regression,2,Temperature,"[""Temperature""]",3,0.949740034662045,0.9388458225667528,0.010894212095292288
+logistic_regression_full,logistic_regression,2,Temperature,"[""Temperature""]",4,0.949740034662045,0.9410745233968805,0.008665511265164572
+logistic_regression_full,logistic_regression,2,Temperature,"[""Temperature""]",5,0.949740034662045,0.9365768896611643,0.013163145000880783
+logistic_regression_full,logistic_regression,2,Temperature,"[""Temperature""]",6,0.949740034662045,0.9352890422778257,0.014450992384219319
+logistic_regression_full,logistic_regression,2,Temperature,"[""Temperature""]",7,0.949740034662045,0.9405684754521964,0.00917155920984869
+logistic_regression_full,logistic_regression,2,Temperature,"[""Temperature""]",8,0.949740034662045,0.9335634167385677,0.016176617923477354
+logistic_regression_full,logistic_regression,2,Temperature,"[""Temperature""]",9,0.949740034662045,0.9360967184801382,0.01364331618190684
+logistic_regression_full,logistic_regression,2,Temperature,"[""Temperature""]",10,0.949740034662045,0.9386343993085566,0.011105635353488408
+logistic_regression_full,logistic_regression,2,Humidity,"[""Humidity""]",1,0.949740034662045,0.9297945205479452,0.019945514114099838
+logistic_regression_full,logistic_regression,2,Humidity,"[""Humidity""]",2,0.949740034662045,0.935042735042735,0.01469729961930999
+logistic_regression_full,logistic_regression,2,Humidity,"[""Humidity""]",3,0.949740034662045,0.9367521367521368,0.012987897909908286
+logistic_regression_full,logistic_regression,2,Humidity,"[""Humidity""]",4,0.949740034662045,0.9416809605488851,0.00805907411315998
+logistic_regression_full,logistic_regression,2,Humidity,"[""Humidity""]",5,0.949740034662045,0.9321888412017167,0.017551193460328296
+logistic_regression_full,logistic_regression,2,Humidity,"[""Humidity""]",6,0.949740034662045,0.9308283518360376,0.018911682826007414
+logistic_regression_full,logistic_regression,2,Humidity,"[""Humidity""]",7,0.949740034662045,0.9332191780821918,0.01652085657985325
+logistic_regression_full,logistic_regression,2,Humidity,"[""Humidity""]",8,0.949740034662045,0.934931506849315,0.01480852781273001
+logistic_regression_full,logistic_regression,2,Humidity,"[""Humidity""]",9,0.949740034662045,0.9289991445680068,0.020740890094038233
+logistic_regression_full,logistic_regression,2,Humidity,"[""Humidity""]",10,0.949740034662045,0.934018851756641,0.01572118290540403
+logistic_regression_full,logistic_regression,2,Light,"[""Light""]",1,0.949740034662045,0.5169172932330827,0.4328227414289624
+logistic_regression_full,logistic_regression,2,Light,"[""Light""]",2,0.949740034662045,0.49571020019065776,0.4540298344713873
+logistic_regression_full,logistic_regression,2,Light,"[""Light""]",3,0.949740034662045,0.5094339622641509,0.4403060723978941
+logistic_regression_full,logistic_regression,2,Light,"[""Light""]",4,0.949740034662045,0.5174693106704438,0.43227072399160127
+logistic_regression_full,logistic_regression,2,Light,"[""Light""]",5,0.949740034662045,0.49951969260326606,0.450220342058779
+logistic_regression_full,logistic_regression,2,Light,"[""Light""]",6,0.949740034662045,0.5198156682027649,0.4299243664592801
+logistic_regression_full,logistic_regression,2,Light,"[""Light""]",7,0.949740034662045,0.5085714285714286,0.4411686060906165
+logistic_regression_full,logistic_regression,2,Light,"[""Light""]",8,0.949740034662045,0.5136921624173749,0.4360478722446701
+logistic_regression_full,logistic_regression,2,Light,"[""Light""]",9,0.949740034662045,0.500945179584121,0.44879485507792405
+logistic_regression_full,logistic_regression,2,Light,"[""Light""]",10,0.949740034662045,0.5098039215686274,0.4399361130934176
+logistic_regression_full,logistic_regression,2,CO2,"[""CO2""]",1,0.949740034662045,0.3212121212121212,0.6285279134499238
+logistic_regression_full,logistic_regression,2,CO2,"[""CO2""]",2,0.949740034662045,0.3063063063063063,0.6434337283557388
+logistic_regression_full,logistic_regression,2,CO2,"[""CO2""]",3,0.949740034662045,0.3168516649848638,0.6328883696771812
+logistic_regression_full,logistic_regression,2,CO2,"[""CO2""]",4,0.949740034662045,0.30278884462151395,0.6469511900405311
+logistic_regression_full,logistic_regression,2,CO2,"[""CO2""]",5,0.949740034662045,0.29458917835671344,0.6551508563053317
+logistic_regression_full,logistic_regression,2,CO2,"[""CO2""]",6,0.949740034662045,0.3163163163163163,0.6334237183457287
+logistic_regression_full,logistic_regression,2,CO2,"[""CO2""]",7,0.949740034662045,0.32142857142857145,0.6283114632334736
+logistic_regression_full,logistic_regression,2,CO2,"[""CO2""]",8,0.949740034662045,0.31749241658240646,0.6322476180796386
+logistic_regression_full,logistic_regression,2,CO2,"[""CO2""]",9,0.949740034662045,0.333984375,0.615755659662045
+logistic_regression_full,logistic_regression,2,CO2,"[""CO2""]",10,0.949740034662045,0.301010101010101,0.6487299336519441
+logistic_regression_full,logistic_regression,2,hour_sin,"[""hour_sin""]",1,0.949740034662045,0.9251101321585903,0.02462990250345476
+logistic_regression_full,logistic_regression,2,hour_sin,"[""hour_sin""]",2,0.949740034662045,0.9344978165938864,0.01524221806815862
+logistic_regression_full,logistic_regression,2,hour_sin,"[""hour_sin""]",3,0.949740034662045,0.9264448336252189,0.02329520103682614
+logistic_regression_full,logistic_regression,2,hour_sin,"[""hour_sin""]",4,0.949740034662045,0.9313640312771503,0.018376003384894757
+logistic_regression_full,logistic_regression,2,hour_sin,"[""hour_sin""]",5,0.949740034662045,0.9310043668122271,0.01873566784981795
+logistic_regression_full,logistic_regression,2,hour_sin,"[""hour_sin""]",6,0.949740034662045,0.9283216783216783,0.021418356340366707
+logistic_regression_full,logistic_regression,2,hour_sin,"[""hour_sin""]",7,0.949740034662045,0.9255039439088519,0.024236090753193107
+logistic_regression_full,logistic_regression,2,hour_sin,"[""hour_sin""]",8,0.949740034662045,0.9263157894736842,0.023424245188360837
+logistic_regression_full,logistic_regression,2,hour_sin,"[""hour_sin""]",9,0.949740034662045,0.9313640312771503,0.018376003384894757
+logistic_regression_full,logistic_regression,2,hour_sin,"[""hour_sin""]",10,0.949740034662045,0.9307624890446976,0.018977545617347436
+logistic_regression_full,logistic_regression,2,hour_cos,"[""hour_cos""]",1,0.949740034662045,0.9524632670700086,-0.0027232324079635717
+logistic_regression_full,logistic_regression,2,hour_cos,"[""hour_cos""]",2,0.949740034662045,0.9559965487489215,-0.006256514086876441
+logistic_regression_full,logistic_regression,2,hour_cos,"[""hour_cos""]",3,0.949740034662045,0.9509043927648578,-0.0011643581028127903
+logistic_regression_full,logistic_regression,2,hour_cos,"[""hour_cos""]",4,0.949740034662045,0.9559965487489215,-0.006256514086876441
+logistic_regression_full,logistic_regression,2,hour_cos,"[""hour_cos""]",5,0.949740034662045,0.9533678756476683,-0.0036278409856232985
+logistic_regression_full,logistic_regression,2,hour_cos,"[""hour_cos""]",6,0.949740034662045,0.9534482758620689,-0.0037082412000238874
+logistic_regression_full,logistic_regression,2,hour_cos,"[""hour_cos""]",7,0.949740034662045,0.9509043927648578,-0.0011643581028127903
+logistic_regression_full,logistic_regression,2,hour_cos,"[""hour_cos""]",8,0.949740034662045,0.9542709232096636,-0.004530888547618517
+logistic_regression_full,logistic_regression,2,hour_cos,"[""hour_cos""]",9,0.949740034662045,0.9526270456503014,-0.002887010988256389
+logistic_regression_full,logistic_regression,2,hour_cos,"[""hour_cos""]",10,0.949740034662045,0.9534482758620689,-0.0037082412000238874
+logistic_regression_full,logistic_regression,2,weekday_sin,"[""weekday_sin""]",1,0.949740034662045,0.9515570934256056,-0.0018170587635605306
+logistic_regression_full,logistic_regression,2,weekday_sin,"[""weekday_sin""]",2,0.949740034662045,0.9480968858131488,0.0016431488488962698
+logistic_regression_full,logistic_regression,2,weekday_sin,"[""weekday_sin""]",3,0.949740034662045,0.9507346585998271,-0.0009946239377820465
+logistic_regression_full,logistic_regression,2,weekday_sin,"[""weekday_sin""]",4,0.949740034662045,0.9498269896193772,-8.695495733213043e-05
+logistic_regression_full,logistic_regression,2,weekday_sin,"[""weekday_sin""]",5,0.949740034662045,0.9498269896193772,-8.695495733213043e-05
+logistic_regression_full,logistic_regression,2,weekday_sin,"[""weekday_sin""]",6,0.949740034662045,0.9506493506493506,-0.0009093159873055923
+logistic_regression_full,logistic_regression,2,weekday_sin,"[""weekday_sin""]",7,0.949740034662045,0.9524632670700086,-0.0027232324079635717
+logistic_regression_full,logistic_regression,2,weekday_sin,"[""weekday_sin""]",8,0.949740034662045,0.9489177489177489,0.0008222857442961029
+logistic_regression_full,logistic_regression,2,weekday_sin,"[""weekday_sin""]",9,0.949740034662045,0.9498269896193772,-8.695495733213043e-05
+logistic_regression_full,logistic_regression,2,weekday_sin,"[""weekday_sin""]",10,0.949740034662045,0.9508196721311475,-0.0010796374691024457
+logistic_regression_full,logistic_regression,2,weekday_cos,"[""weekday_cos""]",1,0.949740034662045,0.949740034662045,0.0
+logistic_regression_full,logistic_regression,2,weekday_cos,"[""weekday_cos""]",2,0.949740034662045,0.949740034662045,0.0
+logistic_regression_full,logistic_regression,2,weekday_cos,"[""weekday_cos""]",3,0.949740034662045,0.949740034662045,0.0
+logistic_regression_full,logistic_regression,2,weekday_cos,"[""weekday_cos""]",4,0.949740034662045,0.949740034662045,0.0
+logistic_regression_full,logistic_regression,2,weekday_cos,"[""weekday_cos""]",5,0.949740034662045,0.949740034662045,0.0
+logistic_regression_full,logistic_regression,2,weekday_cos,"[""weekday_cos""]",6,0.949740034662045,0.949740034662045,0.0
+logistic_regression_full,logistic_regression,2,weekday_cos,"[""weekday_cos""]",7,0.949740034662045,0.949740034662045,0.0
+logistic_regression_full,logistic_regression,2,weekday_cos,"[""weekday_cos""]",8,0.949740034662045,0.949740034662045,0.0
+logistic_regression_full,logistic_regression,2,weekday_cos,"[""weekday_cos""]",9,0.949740034662045,0.949740034662045,0.0
+logistic_regression_full,logistic_regression,2,weekday_cos,"[""weekday_cos""]",10,0.949740034662045,0.949740034662045,0.0
+logistic_regression_full,logistic_regression,2,is_weekend,"[""is_weekend""]",1,0.949740034662045,0.921832884097035,0.02790715056501003
+logistic_regression_full,logistic_regression,2,is_weekend,"[""is_weekend""]",2,0.949740034662045,0.920863309352518,0.028876725309527007
+logistic_regression_full,logistic_regression,2,is_weekend,"[""is_weekend""]",3,0.949740034662045,0.9147982062780269,0.03494182838401816
+logistic_regression_full,logistic_regression,2,is_weekend,"[""is_weekend""]",4,0.949740034662045,0.9339285714285714,0.0158114632334736
+logistic_regression_full,logistic_regression,2,is_weekend,"[""is_weekend""]",5,0.949740034662045,0.9232142857142858,0.026525748947759276
+logistic_regression_full,logistic_regression,2,is_weekend,"[""is_weekend""]",6,0.949740034662045,0.921146953405018,0.028593081257027086
+logistic_regression_full,logistic_regression,2,is_weekend,"[""is_weekend""]",7,0.949740034662045,0.9216921692169217,0.028047865445123388
+logistic_regression_full,logistic_regression,2,is_weekend,"[""is_weekend""]",8,0.949740034662045,0.9233511586452763,0.02638887601676876
+logistic_regression_full,logistic_regression,2,is_weekend,"[""is_weekend""]",9,0.949740034662045,0.9269162210338681,0.02282381362817698
+logistic_regression_full,logistic_regression,2,is_weekend,"[""is_weekend""]",10,0.949740034662045,0.921832884097035,0.02790715056501003
+logistic_regression_full,logistic_regression,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",1,0.949740034662045,0.923728813559322,0.026011221102723026
+logistic_regression_full,logistic_regression,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",2,0.949740034662045,0.9290540540540541,0.020685980607990984
+logistic_regression_full,logistic_regression,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",3,0.949740034662045,0.9306260575296108,0.019113977132434234
+logistic_regression_full,logistic_regression,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",4,0.949740034662045,0.9343434343434344,0.015396600318610676
+logistic_regression_full,logistic_regression,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",5,0.949740034662045,0.9265822784810127,0.02315775618103233
+logistic_regression_full,logistic_regression,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",6,0.949740034662045,0.9225589225589226,0.027181112103122462
+logistic_regression_full,logistic_regression,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",7,0.949740034662045,0.9243840271877655,0.025356007474279574
+logistic_regression_full,logistic_regression,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",8,0.949740034662045,0.9308600337268128,0.018880000935232233
+logistic_regression_full,logistic_regression,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",9,0.949740034662045,0.9267059814658803,0.023034053196164694
+logistic_regression_full,logistic_regression,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",10,0.949740034662045,0.9258010118043845,0.023939022857660586
+logistic_regression_full,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",1,0.949740034662045,0.9183856502242153,0.031354384437829785
+logistic_regression_full,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",2,0.949740034662045,0.9215686274509803,0.028171407211064703
+logistic_regression_full,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",3,0.949740034662045,0.9144385026737968,0.03530153198824826
+logistic_regression_full,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",4,0.949740034662045,0.9276139410187667,0.022126093643278333
+logistic_regression_full,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",5,0.949740034662045,0.9259589652096343,0.023781069452410764
+logistic_regression_full,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",6,0.949740034662045,0.9134701159678859,0.03626991869415919
+logistic_regression_full,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",7,0.949740034662045,0.9126912691269127,0.037048765535132366
+logistic_regression_full,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",8,0.949740034662045,0.9184397163120568,0.031300318349988254
+logistic_regression_full,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",9,0.949740034662045,0.9192546583850931,0.030485376276951914
+logistic_regression_full,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",10,0.949740034662045,0.9203222918531782,0.029417742808866887
+decision_tree_full,decision_tree,1,Temperature,"[""Temperature""]",1,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,Temperature,"[""Temperature""]",2,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,Temperature,"[""Temperature""]",3,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,Temperature,"[""Temperature""]",4,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,Temperature,"[""Temperature""]",5,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,Temperature,"[""Temperature""]",6,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,Temperature,"[""Temperature""]",7,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,Temperature,"[""Temperature""]",8,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,Temperature,"[""Temperature""]",9,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,Temperature,"[""Temperature""]",10,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,Humidity,"[""Humidity""]",1,0.963855421686747,0.7113970588235294,0.25245836286321754
+decision_tree_full,decision_tree,1,Humidity,"[""Humidity""]",2,0.963855421686747,0.7201458523245214,0.24370956936222554
+decision_tree_full,decision_tree,1,Humidity,"[""Humidity""]",3,0.963855421686747,0.7063129002744739,0.2575425214122731
+decision_tree_full,decision_tree,1,Humidity,"[""Humidity""]",4,0.963855421686747,0.7099725526075022,0.25388286907924473
+decision_tree_full,decision_tree,1,Humidity,"[""Humidity""]",5,0.963855421686747,0.717948717948718,0.24590670373802903
+decision_tree_full,decision_tree,1,Humidity,"[""Humidity""]",6,0.963855421686747,0.7250922509225092,0.2387631707642378
+decision_tree_full,decision_tree,1,Humidity,"[""Humidity""]",7,0.963855421686747,0.716636197440585,0.24721922424616194
+decision_tree_full,decision_tree,1,Humidity,"[""Humidity""]",8,0.963855421686747,0.7018181818181818,0.2620372398685652
+decision_tree_full,decision_tree,1,Humidity,"[""Humidity""]",9,0.963855421686747,0.7053406998158379,0.25851472187090907
+decision_tree_full,decision_tree,1,Humidity,"[""Humidity""]",10,0.963855421686747,0.7170154686078253,0.2468399530789217
+decision_tree_full,decision_tree,1,Light,"[""Light""]",1,0.963855421686747,0.230980751604033,0.732874670082714
+decision_tree_full,decision_tree,1,Light,"[""Light""]",2,0.963855421686747,0.21695533272561532,0.7469000889611317
+decision_tree_full,decision_tree,1,Light,"[""Light""]",3,0.963855421686747,0.23977695167286245,0.7240784700138845
+decision_tree_full,decision_tree,1,Light,"[""Light""]",4,0.963855421686747,0.24709042076991944,0.7167650009168276
+decision_tree_full,decision_tree,1,Light,"[""Light""]",5,0.963855421686747,0.27207207207207207,0.6917833496146749
+decision_tree_full,decision_tree,1,Light,"[""Light""]",6,0.963855421686747,0.24159854677565848,0.7222568749110885
+decision_tree_full,decision_tree,1,Light,"[""Light""]",7,0.963855421686747,0.2246376811594203,0.7392177405273267
+decision_tree_full,decision_tree,1,Light,"[""Light""]",8,0.963855421686747,0.23423423423423423,0.7296211874525127
+decision_tree_full,decision_tree,1,Light,"[""Light""]",9,0.963855421686747,0.2601626016260163,0.7036928200607306
+decision_tree_full,decision_tree,1,Light,"[""Light""]",10,0.963855421686747,0.2230347349177331,0.7408206867690139
+decision_tree_full,decision_tree,1,CO2,"[""CO2""]",1,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,CO2,"[""CO2""]",2,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,CO2,"[""CO2""]",3,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,CO2,"[""CO2""]",4,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,CO2,"[""CO2""]",5,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,CO2,"[""CO2""]",6,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,CO2,"[""CO2""]",7,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,CO2,"[""CO2""]",8,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,CO2,"[""CO2""]",9,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,CO2,"[""CO2""]",10,0.963855421686747,0.963855421686747,0.0
+decision_tree_full,decision_tree,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",1,0.963855421686747,0.7113970588235294,0.25245836286321754
+decision_tree_full,decision_tree,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",2,0.963855421686747,0.7201458523245214,0.24370956936222554
+decision_tree_full,decision_tree,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",3,0.963855421686747,0.7063129002744739,0.2575425214122731
+decision_tree_full,decision_tree,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",4,0.963855421686747,0.7099725526075022,0.25388286907924473
+decision_tree_full,decision_tree,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",5,0.963855421686747,0.717948717948718,0.24590670373802903
+decision_tree_full,decision_tree,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",6,0.963855421686747,0.7250922509225092,0.2387631707642378
+decision_tree_full,decision_tree,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",7,0.963855421686747,0.716636197440585,0.24721922424616194
+decision_tree_full,decision_tree,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",8,0.963855421686747,0.7018181818181818,0.2620372398685652
+decision_tree_full,decision_tree,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",9,0.963855421686747,0.7053406998158379,0.25851472187090907
+decision_tree_full,decision_tree,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",10,0.963855421686747,0.7170154686078253,0.2468399530789217
+decision_tree_full,decision_tree,2,Temperature,"[""Temperature""]",1,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperature,"[""Temperature""]",2,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperature,"[""Temperature""]",3,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperature,"[""Temperature""]",4,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperature,"[""Temperature""]",5,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperature,"[""Temperature""]",6,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperature,"[""Temperature""]",7,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperature,"[""Temperature""]",8,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperature,"[""Temperature""]",9,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperature,"[""Temperature""]",10,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Humidity,"[""Humidity""]",1,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Humidity,"[""Humidity""]",2,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Humidity,"[""Humidity""]",3,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Humidity,"[""Humidity""]",4,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Humidity,"[""Humidity""]",5,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Humidity,"[""Humidity""]",6,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Humidity,"[""Humidity""]",7,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Humidity,"[""Humidity""]",8,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Humidity,"[""Humidity""]",9,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Humidity,"[""Humidity""]",10,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Light,"[""Light""]",1,0.9914965986394558,0.2826321467098166,0.7088644519296392
+decision_tree_full,decision_tree,2,Light,"[""Light""]",2,0.9914965986394558,0.25327510917030566,0.7382214894691501
+decision_tree_full,decision_tree,2,Light,"[""Light""]",3,0.9914965986394558,0.26885245901639343,0.7226441396230624
+decision_tree_full,decision_tree,2,Light,"[""Light""]",4,0.9914965986394558,0.2475355969331873,0.7439610017062686
+decision_tree_full,decision_tree,2,Light,"[""Light""]",5,0.9914965986394558,0.22396416573348266,0.7675324329059732
+decision_tree_full,decision_tree,2,Light,"[""Light""]",6,0.9914965986394558,0.26366559485530544,0.7278310037841504
+decision_tree_full,decision_tree,2,Light,"[""Light""]",7,0.9914965986394558,0.27331887201735355,0.7181777266221023
+decision_tree_full,decision_tree,2,Light,"[""Light""]",8,0.9914965986394558,0.29094827586206895,0.7005483227773869
+decision_tree_full,decision_tree,2,Light,"[""Light""]",9,0.9914965986394558,0.2709677419354839,0.7205288567039719
+decision_tree_full,decision_tree,2,Light,"[""Light""]",10,0.9914965986394558,0.27675675675675676,0.7147398418826991
+decision_tree_full,decision_tree,2,CO2,"[""CO2""]",1,0.9914965986394558,0.7249190938511327,0.2665775047883231
+decision_tree_full,decision_tree,2,CO2,"[""CO2""]",2,0.9914965986394558,0.7110141766630316,0.28048242197642426
+decision_tree_full,decision_tree,2,CO2,"[""CO2""]",3,0.9914965986394558,0.7221621621621621,0.2693344364772937
+decision_tree_full,decision_tree,2,CO2,"[""CO2""]",4,0.9914965986394558,0.7358288770053476,0.2556677216341082
+decision_tree_full,decision_tree,2,CO2,"[""CO2""]",5,0.9914965986394558,0.7060109289617487,0.28548566967770717
+decision_tree_full,decision_tree,2,CO2,"[""CO2""]",6,0.9914965986394558,0.7145969498910676,0.27689964874838824
+decision_tree_full,decision_tree,2,CO2,"[""CO2""]",7,0.9914965986394558,0.7172264355362947,0.2742701631031611
+decision_tree_full,decision_tree,2,CO2,"[""CO2""]",8,0.9914965986394558,0.7209554831704669,0.27054111546898896
+decision_tree_full,decision_tree,2,CO2,"[""CO2""]",9,0.9914965986394558,0.7528916929547844,0.2386049056846714
+decision_tree_full,decision_tree,2,CO2,"[""CO2""]",10,0.9914965986394558,0.717391304347826,0.2741052942916298
+decision_tree_full,decision_tree,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",1,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",2,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",3,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",4,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",5,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",6,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",7,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",8,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",9,0.9914965986394558,0.9914965986394558,0.0
+decision_tree_full,decision_tree,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",10,0.9914965986394558,0.9914965986394558,0.0
+random_forest_full,random_forest,1,Temperature,"[""Temperature""]",1,0.8807339449541285,0.935064935064935,-0.054330990110806554
+random_forest_full,random_forest,1,Temperature,"[""Temperature""]",2,0.8807339449541285,0.9310689310689311,-0.05033498611480258
+random_forest_full,random_forest,1,Temperature,"[""Temperature""]",3,0.8807339449541285,0.9215491559086395,-0.040815210954511016
+random_forest_full,random_forest,1,Temperature,"[""Temperature""]",4,0.8807339449541285,0.9304174950298211,-0.049683550075692584
+random_forest_full,random_forest,1,Temperature,"[""Temperature""]",5,0.8807339449541285,0.929070929070929,-0.04833698411680054
+random_forest_full,random_forest,1,Temperature,"[""Temperature""]",6,0.8807339449541285,0.9275074478649454,-0.046773502910816944
+random_forest_full,random_forest,1,Temperature,"[""Temperature""]",7,0.8807339449541285,0.950199203187251,-0.06946525823312255
+random_forest_full,random_forest,1,Temperature,"[""Temperature""]",8,0.8807339449541285,0.9417670682730924,-0.06103312331896393
+random_forest_full,random_forest,1,Temperature,"[""Temperature""]",9,0.8807339449541285,0.9422310756972112,-0.06149713074308272
+random_forest_full,random_forest,1,Temperature,"[""Temperature""]",10,0.8807339449541285,0.9354518371400199,-0.054717892185891404
+random_forest_full,random_forest,1,Humidity,"[""Humidity""]",1,0.8807339449541285,0.8638412984670875,0.01689264648704103
+random_forest_full,random_forest,1,Humidity,"[""Humidity""]",2,0.8807339449541285,0.8672086720867209,0.013525272867407567
+random_forest_full,random_forest,1,Humidity,"[""Humidity""]",3,0.8807339449541285,0.8656447249774571,0.015089219976671342
+random_forest_full,random_forest,1,Humidity,"[""Humidity""]",4,0.8807339449541285,0.8640864086408641,0.016647536313264433
+random_forest_full,random_forest,1,Humidity,"[""Humidity""]",5,0.8807339449541285,0.8679927667269439,0.012741178227184569
+random_forest_full,random_forest,1,Humidity,"[""Humidity""]",6,0.8807339449541285,0.8695652173913043,0.011168727562824166
+random_forest_full,random_forest,1,Humidity,"[""Humidity""]",7,0.8807339449541285,0.8679927667269439,0.012741178227184569
+random_forest_full,random_forest,1,Humidity,"[""Humidity""]",8,0.8807339449541285,0.8594449418084154,0.021289003145713137
+random_forest_full,random_forest,1,Humidity,"[""Humidity""]",9,0.8807339449541285,0.8622862286228623,0.018447716331266184
+random_forest_full,random_forest,1,Humidity,"[""Humidity""]",10,0.8807339449541285,0.8687782805429864,0.011955664411142042
+random_forest_full,random_forest,1,Light,"[""Light""]",1,0.8807339449541285,0.3445378151260504,0.5361961298280781
+random_forest_full,random_forest,1,Light,"[""Light""]",2,0.8807339449541285,0.3318903318903319,0.5488436130637966
+random_forest_full,random_forest,1,Light,"[""Light""]",3,0.8807339449541285,0.34854771784232363,0.5321862271118049
+random_forest_full,random_forest,1,Light,"[""Light""]",4,0.8807339449541285,0.375,0.5057339449541285
+random_forest_full,random_forest,1,Light,"[""Light""]",5,0.8807339449541285,0.3924731182795699,0.4882608266745586
+random_forest_full,random_forest,1,Light,"[""Light""]",6,0.8807339449541285,0.3659574468085106,0.5147764981456179
+random_forest_full,random_forest,1,Light,"[""Light""]",7,0.8807339449541285,0.34433285509325684,0.5364010898608716
+random_forest_full,random_forest,1,Light,"[""Light""]",8,0.8807339449541285,0.3422913719943423,0.5384425729597861
+random_forest_full,random_forest,1,Light,"[""Light""]",9,0.8807339449541285,0.391123439667129,0.4896105052869995
+random_forest_full,random_forest,1,Light,"[""Light""]",10,0.8807339449541285,0.33472803347280333,0.5460059114813252
+random_forest_full,random_forest,1,CO2,"[""CO2""]",1,0.8807339449541285,0.661504424778761,0.21922952017536745
+random_forest_full,random_forest,1,CO2,"[""CO2""]",2,0.8807339449541285,0.6644736842105263,0.21626026074360216
+random_forest_full,random_forest,1,CO2,"[""CO2""]",3,0.8807339449541285,0.6542261251372119,0.2265078198169166
+random_forest_full,random_forest,1,CO2,"[""CO2""]",4,0.8807339449541285,0.6496674057649667,0.23106653918916176
+random_forest_full,random_forest,1,CO2,"[""CO2""]",5,0.8807339449541285,0.695837780149413,0.1848961648047155
+random_forest_full,random_forest,1,CO2,"[""CO2""]",6,0.8807339449541285,0.6681034482758621,0.2126304966782664
+random_forest_full,random_forest,1,CO2,"[""CO2""]",7,0.8807339449541285,0.6681175190424374,0.21261642591169105
+random_forest_full,random_forest,1,CO2,"[""CO2""]",8,0.8807339449541285,0.6666666666666666,0.21406727828746186
+random_forest_full,random_forest,1,CO2,"[""CO2""]",9,0.8807339449541285,0.665938864628821,0.21479508032530747
+random_forest_full,random_forest,1,CO2,"[""CO2""]",10,0.8807339449541285,0.6622807017543859,0.21845324319974257
+random_forest_full,random_forest,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",1,0.8807339449541285,0.8685714285714285,0.01216251638269994
+random_forest_full,random_forest,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",2,0.8807339449541285,0.8631578947368421,0.017576050217286365
+random_forest_full,random_forest,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",3,0.8807339449541285,0.8612167300380228,0.019517214916105696
+random_forest_full,random_forest,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",4,0.8807339449541285,0.8697318007662835,0.011002144187844953
+random_forest_full,random_forest,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",5,0.8807339449541285,0.8595988538681948,0.0211350910859337
+random_forest_full,random_forest,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",6,0.8807339449541285,0.8700673724735323,0.010666572480596215
+random_forest_full,random_forest,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",7,0.8807339449541285,0.8752362948960303,0.0054976500580982135
+random_forest_full,random_forest,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",8,0.8807339449541285,0.8709055876685935,0.009828357285534994
+random_forest_full,random_forest,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",9,0.8807339449541285,0.8725868725868726,0.00814707236725587
+random_forest_full,random_forest,1,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",10,0.8807339449541285,0.8767908309455588,0.003943114008569726
+random_forest_full,random_forest,2,Temperature,"[""Temperature""]",1,0.9940627650551315,0.9923534409515717,0.0017093241035597284
+random_forest_full,random_forest,2,Temperature,"[""Temperature""]",2,0.9940627650551315,0.9932088285229203,0.0008539365322112191
+random_forest_full,random_forest,2,Temperature,"[""Temperature""]",3,0.9940627650551315,0.9932088285229203,0.0008539365322112191
+random_forest_full,random_forest,2,Temperature,"[""Temperature""]",4,0.9940627650551315,0.9932088285229203,0.0008539365322112191
+random_forest_full,random_forest,2,Temperature,"[""Temperature""]",5,0.9940627650551315,0.9923534409515717,0.0017093241035597284
+random_forest_full,random_forest,2,Temperature,"[""Temperature""]",6,0.9940627650551315,0.9923534409515717,0.0017093241035597284
+random_forest_full,random_forest,2,Temperature,"[""Temperature""]",7,0.9940627650551315,0.9932088285229203,0.0008539365322112191
+random_forest_full,random_forest,2,Temperature,"[""Temperature""]",8,0.9940627650551315,0.9932088285229203,0.0008539365322112191
+random_forest_full,random_forest,2,Temperature,"[""Temperature""]",9,0.9940627650551315,0.9932088285229203,0.0008539365322112191
+random_forest_full,random_forest,2,Temperature,"[""Temperature""]",10,0.9940627650551315,0.9940627650551315,0.0
+random_forest_full,random_forest,2,Humidity,"[""Humidity""]",1,0.9940627650551315,0.9940627650551315,0.0
+random_forest_full,random_forest,2,Humidity,"[""Humidity""]",2,0.9940627650551315,0.9940627650551315,0.0
+random_forest_full,random_forest,2,Humidity,"[""Humidity""]",3,0.9940627650551315,0.9940627650551315,0.0
+random_forest_full,random_forest,2,Humidity,"[""Humidity""]",4,0.9940627650551315,0.9940627650551315,0.0
+random_forest_full,random_forest,2,Humidity,"[""Humidity""]",5,0.9940627650551315,0.9940627650551315,0.0
+random_forest_full,random_forest,2,Humidity,"[""Humidity""]",6,0.9940627650551315,0.9940627650551315,0.0
+random_forest_full,random_forest,2,Humidity,"[""Humidity""]",7,0.9940627650551315,0.9940627650551315,0.0
+random_forest_full,random_forest,2,Humidity,"[""Humidity""]",8,0.9940627650551315,0.9940627650551315,0.0
+random_forest_full,random_forest,2,Humidity,"[""Humidity""]",9,0.9940627650551315,0.9940627650551315,0.0
+random_forest_full,random_forest,2,Humidity,"[""Humidity""]",10,0.9940627650551315,0.9940627650551315,0.0
+random_forest_full,random_forest,2,Light,"[""Light""]",1,0.9940627650551315,0.3203559510567297,0.6737068139984017
+random_forest_full,random_forest,2,Light,"[""Light""]",2,0.9940627650551315,0.29152542372881357,0.7025373413263178
+random_forest_full,random_forest,2,Light,"[""Light""]",3,0.9940627650551315,0.3171007927519819,0.6769619723031496
+random_forest_full,random_forest,2,Light,"[""Light""]",4,0.9940627650551315,0.28762541806020064,0.7064373469949308
+random_forest_full,random_forest,2,Light,"[""Light""]",5,0.9940627650551315,0.2602739726027397,0.7337887924523918
+random_forest_full,random_forest,2,Light,"[""Light""]",6,0.9940627650551315,0.29392265193370165,0.7001401131214298
+random_forest_full,random_forest,2,Light,"[""Light""]",7,0.9940627650551315,0.3052749719416386,0.6887877931134929
+random_forest_full,random_forest,2,Light,"[""Light""]",8,0.9940627650551315,0.33074361820199777,0.6633191468531336
+random_forest_full,random_forest,2,Light,"[""Light""]",9,0.9940627650551315,0.3023516237402016,0.69171114131493
+random_forest_full,random_forest,2,Light,"[""Light""]",10,0.9940627650551315,0.312710911136108,0.6813518539190235
+random_forest_full,random_forest,2,CO2,"[""CO2""]",1,0.9940627650551315,0.7021276595744681,0.29193510548066337
+random_forest_full,random_forest,2,CO2,"[""CO2""]",2,0.9940627650551315,0.6948051948051948,0.2992575702499367
+random_forest_full,random_forest,2,CO2,"[""CO2""]",3,0.9940627650551315,0.6927966101694916,0.3012661548856399
+random_forest_full,random_forest,2,CO2,"[""CO2""]",4,0.9940627650551315,0.72,0.2740627650551315
+random_forest_full,random_forest,2,CO2,"[""CO2""]",5,0.9940627650551315,0.6840390879478827,0.31002367710724876
+random_forest_full,random_forest,2,CO2,"[""CO2""]",6,0.9940627650551315,0.6974248927038627,0.2966378723512688
+random_forest_full,random_forest,2,CO2,"[""CO2""]",7,0.9940627650551315,0.6912242686890574,0.3028384963660741
+random_forest_full,random_forest,2,CO2,"[""CO2""]",8,0.9940627650551315,0.6963123644251626,0.2977504006299688
+random_forest_full,random_forest,2,CO2,"[""CO2""]",9,0.9940627650551315,0.7272727272727273,0.2667900377824042
+random_forest_full,random_forest,2,CO2,"[""CO2""]",10,0.9940627650551315,0.6941431670281996,0.2999195980269319
+random_forest_full,random_forest,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",1,0.9940627650551315,0.9923534409515717,0.0017093241035597284
+random_forest_full,random_forest,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",2,0.9940627650551315,0.9932088285229203,0.0008539365322112191
+random_forest_full,random_forest,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",3,0.9940627650551315,0.9932088285229203,0.0008539365322112191
+random_forest_full,random_forest,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",4,0.9940627650551315,0.9932088285229203,0.0008539365322112191
+random_forest_full,random_forest,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",5,0.9940627650551315,0.9923534409515717,0.0017093241035597284
+random_forest_full,random_forest,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",6,0.9940627650551315,0.9923534409515717,0.0017093241035597284
+random_forest_full,random_forest,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",7,0.9940627650551315,0.9932088285229203,0.0008539365322112191
+random_forest_full,random_forest,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",8,0.9940627650551315,0.9932088285229203,0.0008539365322112191
+random_forest_full,random_forest,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",9,0.9940627650551315,0.9932088285229203,0.0008539365322112191
+random_forest_full,random_forest,2,Temperatura i wilgotność razem,"[""Temperature"", ""Humidity""]",10,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,1,Light,"[""Light""]",1,0.9835390946502057,0.15851272015655576,0.8250263744936499
+minimal,logistic_regression,1,Light,"[""Light""]",2,0.9835390946502057,0.14757281553398058,0.8359662791162251
+minimal,logistic_regression,1,Light,"[""Light""]",3,0.9835390946502057,0.1640625,0.8194765946502057
+minimal,logistic_regression,1,Light,"[""Light""]",4,0.9835390946502057,0.18304431599229287,0.8004947786579129
+minimal,logistic_regression,1,Light,"[""Light""]",5,0.9835390946502057,0.20019249278152068,0.783346601868685
+minimal,logistic_regression,1,Light,"[""Light""]",6,0.9835390946502057,0.17595307917888564,0.8075860154713201
+minimal,logistic_regression,1,Light,"[""Light""]",7,0.9835390946502057,0.15145631067961166,0.8320827839705941
+minimal,logistic_regression,1,Light,"[""Light""]",8,0.9835390946502057,0.1677917068466731,0.8157473878035326
+minimal,logistic_regression,1,Light,"[""Light""]",9,0.9835390946502057,0.18092428711897737,0.8026148075312284
+minimal,logistic_regression,1,Light,"[""Light""]",10,0.9835390946502057,0.15310077519379844,0.8304383194564073
+minimal,logistic_regression,1,hour_sin,"[""hour_sin""]",1,0.9835390946502057,0.9824922760041195,0.001046818646086245
+minimal,logistic_regression,1,hour_sin,"[""hour_sin""]",2,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,hour_sin,"[""hour_sin""]",3,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,hour_sin,"[""hour_sin""]",4,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,hour_sin,"[""hour_sin""]",5,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,hour_sin,"[""hour_sin""]",6,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,hour_sin,"[""hour_sin""]",7,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,hour_sin,"[""hour_sin""]",8,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,hour_sin,"[""hour_sin""]",9,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,hour_sin,"[""hour_sin""]",10,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,hour_cos,"[""hour_cos""]",1,0.9835390946502057,0.9106796116504854,0.07285948299972034
+minimal,logistic_regression,1,hour_cos,"[""hour_cos""]",2,0.9835390946502057,0.9196078431372549,0.06393125151295087
+minimal,logistic_regression,1,hour_cos,"[""hour_cos""]",3,0.9835390946502057,0.9096209912536443,0.07391810339656146
+minimal,logistic_regression,1,hour_cos,"[""hour_cos""]",4,0.9835390946502057,0.9113924050632911,0.07214668958691461
+minimal,logistic_regression,1,hour_cos,"[""hour_cos""]",5,0.9835390946502057,0.9133858267716536,0.07015326787855214
+minimal,logistic_regression,1,hour_cos,"[""hour_cos""]",6,0.9835390946502057,0.9048543689320389,0.07868472571816687
+minimal,logistic_regression,1,hour_cos,"[""hour_cos""]",7,0.9835390946502057,0.9085603112840467,0.07497878336615904
+minimal,logistic_regression,1,hour_cos,"[""hour_cos""]",8,0.9835390946502057,0.9002904162633107,0.08324867838689498
+minimal,logistic_regression,1,hour_cos,"[""hour_cos""]",9,0.9835390946502057,0.901846452866861,0.08169264178334468
+minimal,logistic_regression,1,hour_cos,"[""hour_cos""]",10,0.9835390946502057,0.9017341040462428,0.08180499060396296
+minimal,logistic_regression,1,weekday_sin,"[""weekday_sin""]",1,0.9835390946502057,0.9824922760041195,0.001046818646086245
+minimal,logistic_regression,1,weekday_sin,"[""weekday_sin""]",2,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,weekday_sin,"[""weekday_sin""]",3,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,weekday_sin,"[""weekday_sin""]",4,0.9835390946502057,0.9824922760041195,0.001046818646086245
+minimal,logistic_regression,1,weekday_sin,"[""weekday_sin""]",5,0.9835390946502057,0.9824922760041195,0.001046818646086245
+minimal,logistic_regression,1,weekday_sin,"[""weekday_sin""]",6,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,weekday_sin,"[""weekday_sin""]",7,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,weekday_sin,"[""weekday_sin""]",8,0.9835390946502057,0.9824922760041195,0.001046818646086245
+minimal,logistic_regression,1,weekday_sin,"[""weekday_sin""]",9,0.9835390946502057,0.9824922760041195,0.001046818646086245
+minimal,logistic_regression,1,weekday_sin,"[""weekday_sin""]",10,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,weekday_cos,"[""weekday_cos""]",1,0.9835390946502057,0.9803921568627451,0.0031469377874606685
+minimal,logistic_regression,1,weekday_cos,"[""weekday_cos""]",2,0.9835390946502057,0.9814432989690721,0.0020957956811336054
+minimal,logistic_regression,1,weekday_cos,"[""weekday_cos""]",3,0.9835390946502057,0.9824922760041195,0.001046818646086245
+minimal,logistic_regression,1,weekday_cos,"[""weekday_cos""]",4,0.9835390946502057,0.9803921568627451,0.0031469377874606685
+minimal,logistic_regression,1,weekday_cos,"[""weekday_cos""]",5,0.9835390946502057,0.9824922760041195,0.001046818646086245
+minimal,logistic_regression,1,weekday_cos,"[""weekday_cos""]",6,0.9835390946502057,0.9814432989690721,0.0020957956811336054
+minimal,logistic_regression,1,weekday_cos,"[""weekday_cos""]",7,0.9835390946502057,0.9814432989690721,0.0020957956811336054
+minimal,logistic_regression,1,weekday_cos,"[""weekday_cos""]",8,0.9835390946502057,0.9814432989690721,0.0020957956811336054
+minimal,logistic_regression,1,weekday_cos,"[""weekday_cos""]",9,0.9835390946502057,0.9824922760041195,0.001046818646086245
+minimal,logistic_regression,1,weekday_cos,"[""weekday_cos""]",10,0.9835390946502057,0.9803921568627451,0.0031469377874606685
+minimal,logistic_regression,1,is_weekend,"[""is_weekend""]",1,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,is_weekend,"[""is_weekend""]",2,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,is_weekend,"[""is_weekend""]",3,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,is_weekend,"[""is_weekend""]",4,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,is_weekend,"[""is_weekend""]",5,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,is_weekend,"[""is_weekend""]",6,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,is_weekend,"[""is_weekend""]",7,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,is_weekend,"[""is_weekend""]",8,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,is_weekend,"[""is_weekend""]",9,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,is_weekend,"[""is_weekend""]",10,0.9835390946502057,0.9835390946502057,0.0
+minimal,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",1,0.9835390946502057,0.898635477582846,0.08490361706735972
+minimal,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",2,0.9835390946502057,0.9131707317073171,0.07036836294288862
+minimal,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",3,0.9835390946502057,0.8942774005819593,0.08926169406824647
+minimal,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",4,0.9835390946502057,0.911219512195122,0.07231958245508374
+minimal,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",5,0.9835390946502057,0.9025341130604289,0.08100498158977687
+minimal,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",6,0.9835390946502057,0.9060987415295256,0.0774403531206801
+minimal,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",7,0.9835390946502057,0.8997078870496592,0.08383120760054652
+minimal,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",8,0.9835390946502057,0.8992248062015504,0.0843142884486553
+minimal,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",9,0.9835390946502057,0.8977604673807206,0.08577862726948515
+minimal,logistic_regression,1,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",10,0.9835390946502057,0.8938223938223938,0.08971670082781191
+minimal,logistic_regression,2,Light,"[""Light""]",1,0.9940627650551315,0.2677012609117362,0.7263615041433953
+minimal,logistic_regression,2,Light,"[""Light""]",2,0.9940627650551315,0.23563777994157742,0.758424985113554
+minimal,logistic_regression,2,Light,"[""Light""]",3,0.9940627650551315,0.25,0.7440627650551315
+minimal,logistic_regression,2,Light,"[""Light""]",4,0.9940627650551315,0.23106796116504855,0.7629948038900829
+minimal,logistic_regression,2,Light,"[""Light""]",5,0.9940627650551315,0.21146245059288538,0.7826003144622461
+minimal,logistic_regression,2,Light,"[""Light""]",6,0.9940627650551315,0.24282982791587,0.7512329371392614
+minimal,logistic_regression,2,Light,"[""Light""]",7,0.9940627650551315,0.24807692307692308,0.7459858419782084
+minimal,logistic_regression,2,Light,"[""Light""]",8,0.9940627650551315,0.27740058195926287,0.7166621830958686
+minimal,logistic_regression,2,Light,"[""Light""]",9,0.9940627650551315,0.24612403100775193,0.7479387340473795
+minimal,logistic_regression,2,Light,"[""Light""]",10,0.9940627650551315,0.26396917148362237,0.7300935935715092
+minimal,logistic_regression,2,hour_sin,"[""hour_sin""]",1,0.9940627650551315,0.9949152542372881,-0.0008524891821566349
+minimal,logistic_regression,2,hour_sin,"[""hour_sin""]",2,0.9940627650551315,0.9949152542372881,-0.0008524891821566349
+minimal,logistic_regression,2,hour_sin,"[""hour_sin""]",3,0.9940627650551315,0.9949152542372881,-0.0008524891821566349
+minimal,logistic_regression,2,hour_sin,"[""hour_sin""]",4,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,hour_sin,"[""hour_sin""]",5,0.9940627650551315,0.9949152542372881,-0.0008524891821566349
+minimal,logistic_regression,2,hour_sin,"[""hour_sin""]",6,0.9940627650551315,0.9949152542372881,-0.0008524891821566349
+minimal,logistic_regression,2,hour_sin,"[""hour_sin""]",7,0.9940627650551315,0.9949152542372881,-0.0008524891821566349
+minimal,logistic_regression,2,hour_sin,"[""hour_sin""]",8,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,hour_sin,"[""hour_sin""]",9,0.9940627650551315,0.9949152542372881,-0.0008524891821566349
+minimal,logistic_regression,2,hour_sin,"[""hour_sin""]",10,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,hour_cos,"[""hour_cos""]",1,0.9940627650551315,0.9949152542372881,-0.0008524891821566349
+minimal,logistic_regression,2,hour_cos,"[""hour_cos""]",2,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,hour_cos,"[""hour_cos""]",3,0.9940627650551315,0.9932203389830508,0.0008424260720806265
+minimal,logistic_regression,2,hour_cos,"[""hour_cos""]",4,0.9940627650551315,0.9940728196443692,-1.0054589237751266e-05
+minimal,logistic_regression,2,hour_cos,"[""hour_cos""]",5,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,hour_cos,"[""hour_cos""]",6,0.9940627650551315,0.9940728196443692,-1.0054589237751266e-05
+minimal,logistic_regression,2,hour_cos,"[""hour_cos""]",7,0.9940627650551315,0.9949152542372881,-0.0008524891821566349
+minimal,logistic_regression,2,hour_cos,"[""hour_cos""]",8,0.9940627650551315,0.9949152542372881,-0.0008524891821566349
+minimal,logistic_regression,2,hour_cos,"[""hour_cos""]",9,0.9940627650551315,0.9940728196443692,-1.0054589237751266e-05
+minimal,logistic_regression,2,hour_cos,"[""hour_cos""]",10,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,weekday_sin,"[""weekday_sin""]",1,0.9940627650551315,0.9932203389830508,0.0008424260720806265
+minimal,logistic_regression,2,weekday_sin,"[""weekday_sin""]",2,0.9940627650551315,0.9932203389830508,0.0008424260720806265
+minimal,logistic_regression,2,weekday_sin,"[""weekday_sin""]",3,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,weekday_sin,"[""weekday_sin""]",4,0.9940627650551315,0.9949152542372881,-0.0008524891821566349
+minimal,logistic_regression,2,weekday_sin,"[""weekday_sin""]",5,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,weekday_sin,"[""weekday_sin""]",6,0.9940627650551315,0.9949152542372881,-0.0008524891821566349
+minimal,logistic_regression,2,weekday_sin,"[""weekday_sin""]",7,0.9940627650551315,0.9932203389830508,0.0008424260720806265
+minimal,logistic_regression,2,weekday_sin,"[""weekday_sin""]",8,0.9940627650551315,0.9949152542372881,-0.0008524891821566349
+minimal,logistic_regression,2,weekday_sin,"[""weekday_sin""]",9,0.9940627650551315,0.9932203389830508,0.0008424260720806265
+minimal,logistic_regression,2,weekday_sin,"[""weekday_sin""]",10,0.9940627650551315,0.9949152542372881,-0.0008524891821566349
+minimal,logistic_regression,2,weekday_cos,"[""weekday_cos""]",1,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,weekday_cos,"[""weekday_cos""]",2,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,weekday_cos,"[""weekday_cos""]",3,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,weekday_cos,"[""weekday_cos""]",4,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,weekday_cos,"[""weekday_cos""]",5,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,weekday_cos,"[""weekday_cos""]",6,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,weekday_cos,"[""weekday_cos""]",7,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,weekday_cos,"[""weekday_cos""]",8,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,weekday_cos,"[""weekday_cos""]",9,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,weekday_cos,"[""weekday_cos""]",10,0.9940627650551315,0.9940627650551315,0.0
+minimal,logistic_regression,2,is_weekend,"[""is_weekend""]",1,0.9940627650551315,0.8023598820058997,0.19170288304923178
+minimal,logistic_regression,2,is_weekend,"[""is_weekend""]",2,0.9940627650551315,0.7773359840954275,0.216726780959704
+minimal,logistic_regression,2,is_weekend,"[""is_weekend""]",3,0.9940627650551315,0.8015564202334631,0.1925063448216684
+minimal,logistic_regression,2,is_weekend,"[""is_weekend""]",4,0.9940627650551315,0.8116504854368932,0.18241227961823825
+minimal,logistic_regression,2,is_weekend,"[""is_weekend""]",5,0.9940627650551315,0.7913385826771654,0.20272418237796608
+minimal,logistic_regression,2,is_weekend,"[""is_weekend""]",6,0.9940627650551315,0.7893700787401575,0.20469268631497395
+minimal,logistic_regression,2,is_weekend,"[""is_weekend""]",7,0.9940627650551315,0.7976307996051333,0.1964319654499982
+minimal,logistic_regression,2,is_weekend,"[""is_weekend""]",8,0.9940627650551315,0.802734375,0.19132839005513147
+minimal,logistic_regression,2,is_weekend,"[""is_weekend""]",9,0.9940627650551315,0.8239771646051379,0.17008560044999355
+minimal,logistic_regression,2,is_weekend,"[""is_weekend""]",10,0.9940627650551315,0.8062622309197651,0.18780053413536635
+minimal,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",1,0.9940627650551315,0.798828125,0.19523464005513147
+minimal,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",2,0.9940627650551315,0.7689282202556539,0.2251345447994776
+minimal,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",3,0.9940627650551315,0.7957610789980732,0.19830168605705822
+minimal,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",4,0.9940627650551315,0.8023032629558541,0.1917595020992774
+minimal,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",5,0.9940627650551315,0.7828627069133398,0.21120005814179166
+minimal,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",6,0.9940627650551315,0.7778855480116392,0.21617721704349224
+minimal,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",7,0.9940627650551315,0.7917888563049853,0.20227390875014617
+minimal,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",8,0.9940627650551315,0.7949709864603481,0.19909177859478333
+minimal,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",9,0.9940627650551315,0.821969696969697,0.17209306808543445
+minimal,logistic_regression,2,Kalendarz razem,"[""hour_sin"", ""hour_cos"", ""weekday_sin"", ""weekday_cos"", ""is_weekend""]",10,0.9940627650551315,0.7953667953667953,0.19869596968833614

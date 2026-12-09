@@ -1,0 +1,22 @@
+test_cleaning_preserves_current_data (test_preparation.PreparationTests.test_cleaning_preserves_current_data) ... ok
+test_cyclic_hour_is_continuous_across_midnight (test_preparation.PreparationTests.test_cyclic_hour_is_continuous_across_midnight) ... ok
+test_extraction_ignores_stale_marker_and_zip_paths (test_preparation.PreparationTests.test_extraction_ignores_stale_marker_and_zip_paths) ... ok
+test_features_do_not_use_target_or_future_rows (test_preparation.PreparationTests.test_features_do_not_use_target_or_future_rows) ... ok
+test_invalid_physical_measurement_is_rejected (test_preparation.PreparationTests.test_invalid_physical_measurement_is_rejected) ... ok
+test_loader_rejects_bad_schema_target_and_time (test_preparation.PreparationTests.test_loader_rejects_bad_schema_target_and_time) ... ok
+test_model_template_is_unfitted_and_drops_other_columns (test_preparation.PreparationTests.test_model_template_is_unfitted_and_drops_other_columns) ... ok
+test_preprocessor_does_not_fit_on_validation (test_preparation.PreparationTests.test_preprocessor_does_not_fit_on_validation) ... ok
+test_seed_has_one_source (test_preparation.PreparationTests.test_seed_has_one_source) ... ok
+test_sensor_dependencies_and_all_subsets (test_preparation.PreparationTests.test_sensor_dependencies_and_all_subsets) ... ok
+test_temporal_folds_have_gap_and_both_classes (test_preparation.PreparationTests.test_temporal_folds_have_gap_and_both_classes) ... ok
+test_error_rows_preserve_source_ids_and_change_at_second_row (test_results.ResultTests.test_error_rows_preserve_source_ids_and_change_at_second_row) ... ok
+test_feature_comparison_keeps_parameters_fixed (test_results.ResultTests.test_feature_comparison_keeps_parameters_fixed) ... ok
+test_metrics_and_confusion_counts (test_results.ResultTests.test_metrics_and_confusion_counts) ... ok
+test_minimum_sensor_rule_is_applied_before_quality_tie_break (test_results.ResultTests.test_minimum_sensor_rule_is_applied_before_quality_tie_break) ... ok
+test_search_is_complete_and_sensor_counts_are_not_feature_counts (test_results.ResultTests.test_search_is_complete_and_sensor_counts_are_not_feature_counts) ... ok
+test_summary_is_mean_of_period_scores_not_score_on_joined_data (test_results.ResultTests.test_summary_is_mean_of_period_scores_not_score_on_joined_data) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.370s
+
+OK

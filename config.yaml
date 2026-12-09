@@ -1,4 +1,4 @@
-# Wspólne ustawienia dla wszystkich notebooków i przyszłych modeli.
+# Wspólne ustawienia wszystkich notebooków i modeli.
 random_seed: 42
 paths:
   raw_data: data/raw
@@ -25,3 +25,15 @@ experiments:
   primary_metric: f1
   max_f1_drop: 0.02
   selection_rule: min_sensors_then_max_mean_f1_then_min_std_then_name
+  # Zakresy ustalone w poprzednim szablonie, przed poznaniem wyników.
+  parameter_grids:
+    logistic_regression:
+      model__C: [0.1, 1.0, 10.0]
+    decision_tree:
+      model__max_depth: [3, 5, null]
+      model__min_samples_leaf: [1, 10]
+    random_forest:
+      model__max_depth: [5, null]
+      model__min_samples_leaf: [1, 10]
+  permutation_repeats: 10
+  probability_threshold: 0.5

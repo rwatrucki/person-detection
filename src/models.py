@@ -1,4 +1,4 @@
-"""Przygotowanie walidacji i niedopasowanych potoków. Moduł nie uczy modeli."""
+"""Budowa nowych potoków: wybór kolumn, uzupełnianie braków, skala i model."""
 
 from sklearn.base import clone
 from sklearn.compose import ColumnTransformer
@@ -7,23 +7,16 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.feature_selection import VarianceThreshold
 from sklearn.impute import SimpleImputer
 from sklearn.linear_model import LogisticRegression
-from sklearn.model_selection import TimeSeriesSplit
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 from sklearn.tree import DecisionTreeClassifier
 
 from src.data import load_config
-
-
-def make_time_cv() -> TimeSeriesSplit:
-    """Te same granice czasowe dla wszystkich modeli i zestawów cech."""
-    config = load_config()["validation"]
-    return TimeSeriesSplit(n_splits=config["n_splits"],
-                           test_size=config["test_size"], gap=config["gap"])
+from src.validation import make_time_cv
 
 
 def make_preprocessor(scale: bool = True) -> Pipeline:
-    """Nowy potok imputacji i skalowania; fit tylko na treningu danego folda."""
+    """Nowe uzupełnianie braków i skalowanie, uczone na wcześniejszych danych."""
     steps = [("imputer", SimpleImputer(strategy="median", keep_empty_features=True))]
     if scale:
         steps.append(("scaler", StandardScaler()))
@@ -34,7 +27,7 @@ def make_model_pipeline(columns, model, scale=True, remove_constant=False) -> Pi
     """ColumnTransformer → opcjonalna selekcja → model. Bez wywołania fit.
 
     Selekcja stałych cech jest domyślnie wyłączona, bo krótki trening może nie
-    zawierać np. weekendu. Ewentualna selekcja musi uczyć się wewnątrz folda.
+    zawierać np. weekendu. Selekcja uczy się tylko na części uczącej.
     """
     forbidden = {"Occupancy", "date", "row_id"}.intersection(columns)
     if forbidden:

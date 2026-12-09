@@ -5,9 +5,10 @@ flowchart LR
     E --> F[Czyszczenie i cechy]
     F --> V[Walidacja czasowa całych potoków]
     V --> M[Porównanie modeli i zestawów czujników]
-    M --> I[Interpretacja na walidacji]
-    I --> Z[Wybór i zamrożenie rozwiązań]
+    M --> Z[Wybór i zapis rozwiązań]
+    Z --> I[Interpretacja na walidacji bez zmiany wyboru]
     Z --> R[Dopasowanie potoków na całym treningu]
     R --> K[Końcowa ocena osobno na obu testach]
+    I --> K
     H --> K
     K --> W[Analiza błędów, kosztu i wnioski]

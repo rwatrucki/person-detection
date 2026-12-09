@@ -1,0 +1,17 @@
+﻿solution,podzial,cecha,waznosc_drzewa
+decision_tree_full,1,Temperature,0.012734981669433793
+decision_tree_full,1,Humidity,0.012466222122882753
+decision_tree_full,1,Light,0.9747987962076835
+decision_tree_full,1,CO2,0.0
+decision_tree_full,2,Temperature,0.008249457747524884
+decision_tree_full,2,Humidity,0.0
+decision_tree_full,2,Light,0.9818790278534931
+decision_tree_full,2,CO2,0.009871514398981894
+random_forest_full,1,Temperature,0.1315481963235419
+random_forest_full,1,Humidity,0.03151185344033758
+random_forest_full,1,Light,0.5725418601246035
+random_forest_full,1,CO2,0.2643980901115171
+random_forest_full,2,Temperature,0.0873479223036205
+random_forest_full,2,Humidity,0.018297064246364028
+random_forest_full,2,Light,0.5840319834729423
+random_forest_full,2,CO2,0.3103230299770732

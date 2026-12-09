@@ -1,0 +1,29 @@
+﻿solution,cecha_lub_grupa,sredni_spadek_f1
+decision_tree_full,Light,0.7255530078357155
+decision_tree_full,CO2,0.1345984440925348
+decision_tree_full,Humidity,0.12534371681418927
+decision_tree_full,Temperatura i wilgotność razem,0.12534371681418927
+decision_tree_full,Temperature,0.0
+logistic_regression_full,Light,0.6180271857750091
+logistic_regression_full,CO2,0.46554984161287777
+logistic_regression_full,Temperature,0.056600892282629156
+logistic_regression_full,Temperatura i wilgotność razem,0.05590447104742166
+logistic_regression_full,Kalendarz razem,0.026894134097850825
+logistic_regression_full,is_weekend,0.013391185167594716
+logistic_regression_full,hour_sin,0.010335561706365754
+logistic_regression_full,Humidity,0.008351009171481988
+logistic_regression_full,weekday_cos,0.007891472485892781
+logistic_regression_full,weekday_sin,-0.0002659649422259103
+logistic_regression_full,hour_cos,-0.0018013599854444008
+minimal,Light,0.7809568802758199
+minimal,Kalendarz razem,0.14144508943527315
+minimal,is_weekend,0.09682058236161359
+minimal,hour_cos,0.03758367049955627
+minimal,weekday_cos,0.0010482226012587582
+minimal,weekday_sin,0.00025969203950635956
+minimal,hour_sin,-0.00024603028145051
+random_forest_full,Light,0.6077599817382084
+random_forest_full,CO2,0.254550225353375
+random_forest_full,Humidity,0.007524907177484952
+random_forest_full,Temperatura i wilgotność razem,0.006486368724693608
+random_forest_full,Temperature,-0.026336851863027214

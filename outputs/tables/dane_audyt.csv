@@ -1,4 +1,2 @@
-﻿,wiersze,kolumny,braki,duplikaty_wierszy,duplikaty_czasu,duplikaty_id,od,do,czas_rosnacy,min_odstep_s,mediana_odstep_s,max_odstep_s
+﻿zbior,wiersze,kolumny,braki,duplikaty_wierszy,duplikaty_czasu,duplikaty_id,od,do,czas_rosnacy,min_odstep_s,mediana_odstep_s,max_odstep_s
 train,8143,7,0,0,0,0,2015-02-04 17:51:00,2015-02-10 09:33:00,True,59.0,60.0,61.0
-test_1,2665,7,0,0,0,0,2015-02-02 14:19:00,2015-02-04 10:43:00,True,59.0,60.0,61.0
-test_2,9752,7,0,0,0,0,2015-02-11 14:48:00,2015-02-18 09:19:00,True,59.0,60.0,61.0

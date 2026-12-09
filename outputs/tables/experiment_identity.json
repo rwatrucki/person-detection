@@ -1,0 +1,84 @@
+{
+  "config": {
+    "random_seed": 42,
+    "paths": {
+      "raw_data": "data/raw",
+      "extracted_data": "data/extracted",
+      "processed_data": "data/processed",
+      "figures": "outputs/figures",
+      "tables": "outputs/tables",
+      "models": "outputs/models"
+    },
+    "dataset": {
+      "uci_id": 357,
+      "target": "Occupancy",
+      "datetime_column": "date",
+      "training_file": "datatraining.txt",
+      "test_files": [
+        "datatest.txt",
+        "datatest2.txt"
+      ]
+    },
+    "validation": {
+      "n_splits": 2,
+      "test_size": 2880,
+      "gap": 60
+    },
+    "experiments": {
+      "primary_metric": "f1",
+      "max_f1_drop": 0.02,
+      "selection_rule": "min_sensors_then_max_mean_f1_then_min_std_then_name",
+      "parameter_grids": {
+        "logistic_regression": {
+          "model__C": [
+            0.1,
+            1.0,
+            10.0
+          ]
+        },
+        "decision_tree": {
+          "model__max_depth": [
+            3,
+            5,
+            null
+          ],
+          "model__min_samples_leaf": [
+            1,
+            10
+          ]
+        },
+        "random_forest": {
+          "model__max_depth": [
+            5,
+            null
+          ],
+          "model__min_samples_leaf": [
+            1,
+            10
+          ]
+        }
+      },
+      "permutation_repeats": 10,
+      "probability_threshold": 0.5
+    }
+  },
+  "training_sha256": "b2c4d0ce2b9e4e453c476f7125ef31aeec2d1f5c7f5572d0e80de3df6521ab56",
+  "code": {
+    "data": "32ab975b772e2cfe87ff3708a59d684d22560d3849c8e63516912e8a215d32a2",
+    "cleaning": "15d7366f4173b6e40e1bd8ca0cd5ce1555a2e245dd961efe225ac116185a4d60",
+    "features": "dcec44ef9b321326a08bf2fbb64592e9a728a2baab48caf98dc21264d0072c92",
+    "models": "eca5794c1e4363581bd6ce2b6accf9b5b55701ed35b53f8e7471b0a0f417fb15",
+    "validation": "475ed4fc4208ecec427354d069ed3b30bbff0fbca4fc11ea1a83480d2526b97c",
+    "evaluation": "0b0e875dad52a00e034277dfc0cdffa104fe0531eebcff29bbf71fdef3f0be1c",
+    "experiments": "fe416269d80af68d1f1f8d0004db8329a7e1c4eb849fc608c6fb235652928b5b"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0"
+  },
+  "fingerprint": "ee11ebd71f0b334b546ca139e2537b31140e060b7fda4e9f1f14a835a916c9e6"
+}

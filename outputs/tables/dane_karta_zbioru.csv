@@ -7,7 +7,7 @@ jednostka_obserwacji,pomiar około jednej minuty w pomieszczeniu
 cel,Occupancy: 0 = brak osób; 1 = obecność
 etykiety,ustalane na podstawie zdjęć według dokumentacji UCI
 podzial,oryginalny train + test_1 + test_2; bez losowego mieszania
-liczba_wierszy_lacznie,20560
+liczba_wierszy_treningu,8143
 okres_treningu,2015-02-04 17:51:00 — 2015-02-10 09:33:00
 strefa_czasowa,nieudokumentowana w plikach
 data_pobrania,niezapisana; nie ustalam jej na podstawie daty pliku

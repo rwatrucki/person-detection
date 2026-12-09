@@ -2,6 +2,7 @@
   "source_url": "https://archive.ics.uci.edu/dataset/357/occupancy+detection",
   "source_doi": "10.24432/C5X01N",
   "random_seed": 42,
+  "created_at_utc": "2026-12-08T20:47:43.275680+00:00",
   "files": {
     "train": {
       "path": "data\\extracted\\datatraining.txt",
@@ -9,7 +10,7 @@
     }
   },
   "environment": {
-    "python": "3.12.15",
+    "python": "3.12.16",
     "numpy": "2.5.4",
     "pandas": "3.0.6",
     "scikit-learn": "1.9.1",
@@ -45,7 +46,39 @@
     "experiments": {
       "primary_metric": "f1",
       "max_f1_drop": 0.02,
-      "selection_rule": "min_sensors_then_max_mean_f1_then_min_std_then_name"
+      "selection_rule": "min_sensors_then_max_mean_f1_then_min_std_then_name",
+      "parameter_grids": {
+        "logistic_regression": {
+          "model__C": [
+            0.1,
+            1.0,
+            10.0
+          ]
+        },
+        "decision_tree": {
+          "model__max_depth": [
+            3,
+            5,
+            null
+          ],
+          "model__min_samples_leaf": [
+            1,
+            10
+          ]
+        },
+        "random_forest": {
+          "model__max_depth": [
+            5,
+            null
+          ],
+          "model__min_samples_leaf": [
+            1,
+            10
+          ]
+        }
+      },
+      "permutation_repeats": 10,
+      "probability_threshold": 0.5
     }
   },
   "scope": "tylko trening; bez uczenia modeli"

@@ -1,4 +1,4 @@
-"""Czyszczenie danych i tworzenie cech do późniejszego porównania modeli."""
+"""Cechy bieżącego pomiaru i zestawy fizycznych czujników."""
 
 from itertools import combinations
 
@@ -6,30 +6,10 @@ import numpy as np
 import pandas as pd
 
 from src.data import SENSORS
+# Zgodność z wcześniejszymi importami; czyszczenie ma teraz osobny moduł.
+from src.cleaning import clean_data, standardize_types, validate_measurements
 
 CALENDAR_FEATURES = ["hour_sin", "hour_cos", "weekday_sin", "weekday_cos", "is_weekend"]
-
-
-def standardize_types(frame: pd.DataFrame) -> pd.DataFrame:
-    """Ujednolica typy na kopii; nie zmienia wartości ani kolejności wierszy."""
-    result = frame.copy()
-    result[[*SENSORS, "HumidityRatio"]] = result[[*SENSORS, "HumidityRatio"]].astype(float)
-    result["Occupancy"] = result["Occupancy"].astype("int64")
-    return result
-
-
-def validate_measurements(frame: pd.DataFrame) -> pd.DataFrame:
-    """Proste reguły dziedzinowe. Braki pomiarów zostają do imputacji w foldzie."""
-    invalid = ((frame["Humidity"].notna() & ~frame["Humidity"].between(0, 100))
-               | (frame[["Light", "CO2", "HumidityRatio"]] < 0).any(axis=1))
-    if invalid.any():
-        raise ValueError(f"Pomiary niezgodne z regułami w {int(invalid.sum())} wierszach.")
-    return frame
-
-
-def clean_data(frame: pd.DataFrame) -> pd.DataFrame:
-    """Jawne kroki czyszczenia z .pipe, bez dopasowania statystyk do danych."""
-    return frame.pipe(standardize_types).pipe(validate_measurements)
 
 
 def make_features(frame: pd.DataFrame) -> pd.DataFrame:
