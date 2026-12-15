@@ -4,7 +4,7 @@
 
 **Rodzaj:** projekt końcowy na studiach podyplomowych Data Science.
 
-**Aktualizacja:** 8 grudnia 2026 r.
+**Aktualizacja:** 15 grudnia 2026 r.
 
 **Stan:** obliczenia wykonane; materiał gotowy do konsultacji. Tekst DOCX do opracowania.
 
@@ -33,8 +33,8 @@ Odpowiedzi wraz z liczbami są w notebooku 07 i `outputs/tables/odpowiedzi_badaw
 | [06_interpretacja](../notebooks/06_interpretacja.ipynb) | Ważność przez przemieszanie, współczynniki i drzewo | 10 |
 | [07_ocena_koncowa_i_wnioski](../notebooks/07_ocena_koncowa_i_wnioski.ipynb) | Dwa testy, błędy, odpowiedzi i ograniczenia | 9, 11–12 |
 
-Dawne notebooki `02_przygotowanie_danych`, `03_modelowanie` i
-`04_wyniki_i_wykresy` zastąpiły mniejsze etapy 02–07. Nie są już szablonami.
+Etapy 02–07 zastąpiły stare notebooki. Dawny `02_przygotowanie_danych` jest w
+`notebooks/archiwum/`. `03_modelowanie` i `04_wyniki_i_wykresy` są w historii Git.
 Taki podział oddziela czyszczenie, tworzenie cech, sposób sprawdzania modelu,
 modelowanie, interpretację i końcową ocenę. Kod wspólny jest w `src`.
 
@@ -50,7 +50,7 @@ Nie przenosimy automatycznie wymagań na wyższą ocenę z osobnego kursu na pra
 | 1 | Zachowanie oryginalnego treningu i dwóch testów; role opisane w 00 | Wykonane, z jawnym wcześniejszym audytem technicznym testów |
 | 2 | Schemat, typy, braki, duplikaty, czas, cztery reguły i EDA | Wykonane w 00–01 |
 | 3 | Funkcje-kroki z `.pipe`, raport przed i po; brak usuwania poprawnych wierszy | Wykonane w 02 i `src/cleaning.py` |
-| 4 | Brak realnych braków; porównanie średniej i mediany po ukryciu 10% komórek | Wykonane ćwiczenie w 02; brak podstaw do rozpoznania mechanizmu realnej awarii |
+| 4 | Brak realnych braków; porównanie średniej i mediany przy 10% szansy ukrycia każdej komórki | Wykonane ćwiczenie w 02; brak podstaw do rozpoznania mechanizmu realnej awarii |
 | 5 | Reguła IQR i decyzje: wartości skrajne zachowano, bez potwierdzonego błędu | Wykonane w 01–02 |
 | 6 | Godzina, dzień tygodnia, weekend, HumidityRatio; uzasadnienie i pomiar wpływu | Wykonane w 03 i 05 |
 | 7 | Wybór kolumn, uzupełnianie braków, skala i model w jednym potoku | Wykonane w 04–05 |
@@ -129,7 +129,7 @@ zagnieżdżonej walidacji ani kalibracji dla samego zwiększenia zakresu.
 Obliczeniowo przygotowano: trzy właściwe modele i punkt odniesienia,
 cztery metryki, dwa testy, ważność cech, analizę błędów, porównanie liczby
 czujników z jakością i ponad trzy informacyjne wykresy wyników.
-Diagram procesu zapisano w PNG, SVG i [Mermaid](proces_analizy.mmd).
+Diagram procesu jest dostępny w [PNG](../outputs/figures/proces_analizy.png) i [SVG](../outputs/figures/proces_analizy.svg).
 
 Do wykonania przy pisaniu pracy:
 
@@ -162,10 +162,8 @@ do opracowania, nie gotowymi rozdziałami pracy.
 
 Instrukcja uruchomienia jest w [README](../README.md). Wykonanie notebooków
 w osobnych sesjach dokumentuje `outputs/tables/notebook_execution.json`.
-Nowe środowisko Pythona zainstalowano z `requirements.txt`, a następnie
-uzgodniono z pełną listą wersji `requirements.lock.txt`. Powtórzenie od samych
-danych źródłowych w osobnym katalogu ponownie wykonało wszystkie osiem notebooków,
-990 dopasowań głównego porównania i 17 testów funkcji. Wszystkie 26 porównywanych
-tabel jest zgodnych z pierwszym przebiegiem. Raport:
-`outputs/tables/full_reproduction.json`; wyniki testów: `unit_tests.txt`.
-Instalacja środowiska conda pozostaje alternatywą, której osobno nie sprawdzano.
+Szczegóły kontroli i porównanie z wersją wyjściową zawiera [audyt](audyt.md).
+W [raporcie powtórzenia](../outputs/tables/full_reproduction.json) są wyniki porównania tabel i grafik.
+Polecenie `src.reproduce` wykonuje obliczenia bez wcześniejszych wyników i sprawdza testy funkcji.
+Oba testy były już znane przed audytem. Zmiana modelu na podstawie tych wyników
+wymagałaby oceny na nowym, wcześniej niewidzianym okresie.

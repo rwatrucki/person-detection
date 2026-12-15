@@ -20,23 +20,24 @@ def output_dir(kind: str):
 
 def save_table(table, name: str, index=True, kind="tables", **csv_options):
     path = output_dir(kind) / f"{name}.csv"
-    table.to_csv(path, encoding="utf-8-sig", index=index, **csv_options)
+    table.to_csv(path, encoding="utf-8-sig", index=index, lineterminator="\n", **csv_options)
     return path
 
 
 def show_table(table, name=None, index=True, rows=None):
     """Pokaż tabelę; opcjonalnie zapisz całość, także gdy pokazujesz tylko początek."""
     display(table if rows is None else table.head(rows))
-    return save_table(table, name, index=index) if name else None
+    if name:
+        save_table(table, name, index=index)
 
 
 def read_table(name, **kwargs):
-    return pd.read_csv(output_dir("tables") / f"{name}.csv", **kwargs)
+    return pd.read_csv(output_dir("tables") / f"{name}.csv", float_precision="round_trip", **kwargs)
 
 
 def save_json(value, name, kind="tables"):
     path = output_dir(kind) / f"{name}.json"
-    path.write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf-8")
+    path.write_text(json.dumps(value, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf-8", newline="\n")
     return path
 
 
@@ -51,7 +52,6 @@ def save_figure(fig, name: str, show=True):
     if show:
         plt.show()
     plt.close(fig)
-    return path
 
 
 def write_manifest(name: str, splits=("train",), extra=None):
@@ -71,6 +71,4 @@ def write_manifest(name: str, splits=("train",), extra=None):
         "config": load_config(),
         **(extra or {}),
     }
-    path = output_dir("tables") / f"{name}_manifest.json"
-    path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
-    return path
+    return save_json(manifest, name + "_manifest")

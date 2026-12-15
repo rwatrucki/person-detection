@@ -12,13 +12,18 @@ from src.cleaning import clean_data, standardize_types, validate_measurements
 CALENDAR_FEATURES = ["hour_sin", "hour_cos", "weekday_sin", "weekday_cos", "is_weekend"]
 
 
-def make_features(frame: pd.DataFrame) -> pd.DataFrame:
+def make_features(frame: pd.DataFrame, variant: str | None = None) -> pd.DataFrame:
     """Cechy bieżącego pomiaru, bez etykiety i bez korzystania z przyszłości.
 
     Transformacja nie wymaga fit: każdy wiersz zależy tylko od własnych danych.
     date i row_id pozostają metadanymi poza macierzą X.
     """
-    result = frame[[*SENSORS, "HumidityRatio"]].copy()
+    # Przy predykcji wymagamy tylko wejść użytych przez wybrany model.
+    columns = feature_sets()[variant]["columns"] if variant else [*SENSORS, "HumidityRatio", *CALENDAR_FEATURES]
+    measurements = [c for c in columns if c not in CALENDAR_FEATURES]
+    result = frame[measurements].copy()
+    if not set(columns).intersection(CALENDAR_FEATURES):
+        return result
     dates = pd.to_datetime(frame["date"], errors="raise")
     if dates.isna().any():
         raise ValueError("Nie można utworzyć cech kalendarzowych bez daty.")

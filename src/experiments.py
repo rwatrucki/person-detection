@@ -7,9 +7,7 @@ import json
 import platform
 
 import joblib
-import numpy as np
 import pandas as pd
-from sklearn.base import clone
 from sklearn.model_selection import ParameterGrid
 from threadpoolctl import threadpool_limits
 
@@ -86,17 +84,16 @@ def run_validation(progress=True):
     results_path = output_dir("tables") / "model_validation.csv"
     frozen_path = output_dir("tables") / "frozen_solutions.json"
     if frozen_path.exists():
-        frozen = read_json("frozen_solutions")
-        if frozen["fingerprint"] != identity["fingerprint"]:
-            raise RuntimeError("Kod lub ustawienia uczenia zmieniły się po ustaleniu rozwiązań. "
-                               "Nie nadpisuj zakończonego eksperymentu; przygotuj osobne badanie.")
+        check_validation_files(read_json("frozen_solutions"))
     rows = []
     if meta_path.exists() and read_json("experiment_identity")["fingerprint"] == identity["fingerprint"]:
         if results_path.exists():
-            rows = pd.read_csv(results_path).to_dict("records")
+            rows = pd.read_csv(results_path, float_precision="round_trip").to_dict("records")
     save_json(identity, "experiment_identity")
-    completed = {row["candidate"] for row in rows if
-                 sum(other["candidate"] == row["candidate"] for other in rows) == len(splits)}
+    completed = set()
+    if rows:
+        counts = pd.DataFrame(rows).groupby("candidate").podzial.nunique()
+        completed = set(counts.index[counts == len(splits)])
     rows = [row for row in rows if row["candidate"] in completed]
     with threadpool_limits(limits=1):
         for index, spec in enumerate(specs, 1):
@@ -158,11 +155,20 @@ def compare_constant_selection():
     return result
 
 
+def check_validation_files(frozen):
+    """Etapy 06 i 07 muszą czytać tabele z tego samego wyboru w 05."""
+    if frozen["fingerprint"] != training_identity()["fingerprint"]:
+        raise RuntimeError("Niezgodne dane, kod lub ustawienia wyboru modeli.")
+    for name, digest in frozen["validation_files"].items():
+        if file_sha256(output_dir("tables") / name) != digest:
+            raise RuntimeError(f"Tabela {name} zmieniła się po wyborze modeli.")
+
+
 def freeze_solutions(selected):
     """Zapisuje ustaloną listę i uczy potoki na całym oryginalnym treningu."""
     identity = training_identity()
     path = output_dir("tables") / "frozen_solutions.json"
-    definitions = json.loads(selected.to_json(orient="records"))
+    definitions = selected.to_dict("records")
     if path.exists():
         old = read_json("frozen_solutions")
         if old["fingerprint"] != identity["fingerprint"] or old["solutions"] != definitions:
@@ -185,6 +191,8 @@ def freeze_solutions(selected):
                           "columns": feature_sets()[spec["variant"]]["columns"]})
     frozen = {**identity, "frozen_at_utc": datetime.now(timezone.utc).isoformat(),
               "solutions": definitions, "model_files": files,
+              "validation_files": {name: file_sha256(output_dir("tables") / name) for name in
+                                   ["model_validation.csv", "model_summary.csv", "selected_solutions.csv"]},
               "decision_source": "wyłącznie walidacja czasowa na oryginalnym treningu"}
     save_json(frozen, "frozen_solutions")
     return frozen

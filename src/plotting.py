@@ -88,7 +88,9 @@ def plot_time_dependence(hourly, autocorr):
     axes[0].set(xlabel="Godzina", ylabel="Obecność [% pomiarów]", ylim=(0, 100),
                 xticks=range(0, 24, 2), title="Obecność według godziny")
     sns.heatmap(autocorr, annot=True, fmt=".2f", cmap="vlag", vmin=-1, vmax=1, ax=axes[1])
-    axes[1].set_title("Podobieństwo kolejnych pomiarów")
+    axes[1].set_title("Autokorelacja")
+    axes[1].set_xticklabels([label.split("_")[-1] for label in autocorr.columns], rotation=0)
+    axes[1].set_xlabel("Odstęp w liczbie pomiarów")
     fig.tight_layout()
     return fig
 
@@ -132,11 +134,11 @@ def plot_process():
         ax.text(i, 0, label, ha="center", va="center", fontsize=10,
                 bbox={"boxstyle": "round,pad=0.6", "facecolor": "#d8edf5", "edgecolor": "#52616b"})
         if i < 5:
-            ax.annotate("", xy=(i + 0.62, 0), xytext=(i + 0.39, 0), arrowprops={"arrowstyle": "->"})
+            ax.annotate("", xy=(i + 0.62, 0), xytext=(i + 0.39, 0), arrowprops={"arrowstyle": "->", "color": "#28485e", "lw": 1.6})
     ax.text(0, -1.05, "Dwa oryginalne testy\nodłożone przed modelowaniem", ha="center", va="center",
             bbox={"boxstyle": "round,pad=0.5", "facecolor": "#fff0d6", "edgecolor": "#9b6829"})
     ax.annotate("", xy=(5, -0.3), xytext=(0.65, -1.05),
-                arrowprops={"arrowstyle": "->", "connectionstyle": "angle,angleA=0,angleB=-90,rad=12"})
+                arrowprops={"arrowstyle": "->", "color": "#28485e", "lw": 1.6, "connectionstyle": "angle,angleA=0,angleB=-90,rad=12"})
     ax.set_title("Przebieg analizy: wybór rozwiązania poprzedza ocenę testową")
     fig.tight_layout()
     return fig
@@ -153,7 +155,7 @@ def plot_model_comparison(baseline, selected):
     ax.errorbar(positions + 0.19, full.mean_f1, yerr=full.std_f1, fmt="none", color="black", capsize=4)
     ax.set(xticks=positions, xticklabels=labels, ylabel="Średnie F1 obecności", ylim=(0, 1.05),
            title="Porównanie modeli z czterema czujnikami — walidacja")
-    ax.legend(loc="lower right")
+    ax.legend(loc="upper left", bbox_to_anchor=(0, -0.10), ncol=2)
     fig.tight_layout()
     return fig
 
@@ -164,13 +166,14 @@ def plot_sensor_quality(summary, selected):
     fig, ax = plt.subplots(figsize=(10, 5))
     for i, row in enumerate(best.itertuples()):
         shift = ((i % 7) - 3) * 0.035
-        ax.scatter(row.n_sensors + shift, row.mean_f1, color="#a6cde0", s=24, alpha=0.8)
+        ax.scatter(row.n_sensors + shift, row.mean_f1, color="#5995b5", s=24, alpha=0.8,
+                   label="Najlepszy wynik wariantu cech" if i == 0 else None)
     minimum = selected.loc[selected.solution.eq("minimal")].iloc[0]
     reference = selected.loc[selected.best_full].iloc[0]
     ax.scatter(minimum.n_sensors, minimum.mean_f1, marker="*", s=240, color="#cf7b28", label="Wybrany mniejszy zestaw", zorder=5)
     ax.scatter(4, reference.mean_f1, marker="D", s=70, color="#2878a0", label="Najlepszy pełny zestaw", zorder=5)
     ax.axhline(minimum.required_f1, ls="--", color="#9b6829", label="Granica dopuszczalnego spadku F1")
-    ax.set(xticks=[1, 2, 3, 4], xlabel="Liczba fizycznych czujników", ylabel="Średnie F1 obecności",
+    ax.set(xticks=[1, 2, 3, 4], xlabel="Liczba rodzajów pomiaru", ylabel="Średnie F1 obecności",
            title="Liczba czujników a jakość — walidacja", ylim=(0, 1.03))
     ax.legend(loc="lower right")
     fig.tight_layout()
@@ -220,7 +223,7 @@ def plot_test_metrics(results):
         ax.tick_params(axis="x", labelrotation=25)
         for label in ax.get_xticklabels():
             label.set_ha("right")
-    axes[1].legend(loc="lower right")
+    axes[1].legend(loc="upper left", bbox_to_anchor=(1, 1))
     fig.suptitle("Końcowa ocena rozwiązań ustalonych przed testami")
     fig.tight_layout()
     return fig
