@@ -15,7 +15,7 @@ def initialize_notebook():
     config = load_config()
     seed = set_seed()
     sns.set_theme(style="whitegrid", context="notebook", font="DejaVu Sans")
-    pd.set_option("display.max_columns", 20)
+    pd.set_option("display.max_columns", 30)
     pd.set_option("display.max_colwidth", 160)
     pd.set_option("display.precision", 4)
     print("Seed:", seed, "| Python:", platform.python_version())

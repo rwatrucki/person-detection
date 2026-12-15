@@ -1,5 +1,6 @@
 """Kontrole odczytu, zależności czujników i ochrony przed wyciekiem."""
 from pathlib import Path
+from hashlib import sha256
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -45,6 +46,18 @@ class PreparationTests(unittest.TestCase):
         sample["date"] = pd.to_datetime(["2026-12-04 23:59:00", "2026-12-05 00:01:00"])
         encoded = make_features(sample)[["hour_sin", "hour_cos"]].to_numpy()
         self.assertLess(np.linalg.norm(encoded[0] - encoded[1]), 0.01)
+
+    def test_variant_needs_only_its_measurements_and_optional_clock(self):
+        sample = self.train.head()
+        all_features = make_features(sample)
+        for name, spec in feature_sets().items():
+            inputs = list(spec["sensors"])
+            if spec["humidity_ratio"]:
+                inputs.append("HumidityRatio")
+            if spec["calendar"]:
+                inputs.append("date")
+            pd.testing.assert_frame_equal(make_features(sample[inputs], name),
+                                          all_features[spec["columns"]])
 
     def test_sensor_dependencies_and_all_subsets(self):
         variants = feature_sets()
@@ -116,11 +129,15 @@ class PreparationTests(unittest.TestCase):
                 for name in files:
                     archive.writestr("../../" + name, "example")
             config = {"paths": {"raw_data": "raw", "extracted_data": "extracted"},
-                      "dataset": {"training_file": files[0], "test_files": files[1:]}}
+                      "dataset": {"training_file": files[0], "test_files": files[1:],
+                                  "sha256": {name: sha256(b"example").hexdigest() for name in files}}}
             with patch("src.data.PROJECT_ROOT", root), patch("src.data.load_config", return_value=config):
                 self.assertEqual(ensure_dataset(), extracted)
                 self.assertTrue(all((extracted / name).is_file() for name in files))
                 self.assertFalse((root / "datatraining.txt").exists())
+                (extracted / files[0]).write_bytes(b"inna wersja")
+                with self.assertRaisesRegex(ValueError, "SHA-256"):
+                    ensure_dataset()
 
 
 if __name__ == "__main__":

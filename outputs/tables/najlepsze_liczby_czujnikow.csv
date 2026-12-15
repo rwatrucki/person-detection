@@ -1,5 +1,0 @@
-﻿n_sensors,model,variant,mean_f1,std_f1
-1,logistic_regression,Light__calendar,0.9888009298526685,0.007441358706295371
-2,logistic_regression,Humidity+Light__calendar,0.9892271744437469,0.008044159587886266
-3,logistic_regression,Temperature+Humidity+Light__ratio,0.9834905396243416,0.0015460492911729324
-4,decision_tree,Temperature+Humidity+Light+CO2,0.9776760101631015,0.019545263663237694

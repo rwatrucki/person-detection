@@ -17,7 +17,12 @@ EXPECTED_COLUMNS = ["date", *MEASUREMENTS, "Occupancy"]
 
 def load_config() -> dict:
     """Ścieżki i parametry mają jedno źródło: config.yaml w katalogu projektu."""
-    return yaml.safe_load((PROJECT_ROOT / "config.yaml").read_text(encoding="utf-8"))
+    config = yaml.safe_load((PROJECT_ROOT / "config.yaml").read_text(encoding="utf-8"))
+    settings = config["experiments"]
+    if (settings["primary_metric"] != "f1" or settings["probability_threshold"] != 0.5
+            or settings["selection_rule"] != "min_sensors_then_max_mean_f1_then_min_std_then_name"):
+        raise ValueError("Ten eksperyment obsługuje tylko F1, próg 0,5 i ustaloną regułę wyboru.")
+    return config
 
 
 def set_seed() -> int:
@@ -34,6 +39,15 @@ def dataset_files() -> dict[str, str]:
             "test_1": dataset["test_files"][0], "test_2": dataset["test_files"][1]}
 
 
+def verify_dataset(folder: Path) -> Path:
+    """Sprawdza bajty plików bez analizowania etykiet."""
+    expected = load_config()["dataset"]["sha256"]
+    for name in dataset_files().values():
+        if file_sha256(folder / name) != expected[name]:
+            raise ValueError(f"Niezgodna suma SHA-256 pliku {name} w {folder.name}. Sprawdź dane UCI.")
+    return folder
+
+
 def ensure_dataset() -> Path:
     """Użyj lokalnych plików lub rozpakuj tylko trzy oczekiwane pliki z ZIP.
 
@@ -45,9 +59,9 @@ def ensure_dataset() -> Path:
     raw_dir = PROJECT_ROOT / paths["raw_data"]
     names = list(dataset_files().values())
     if all((extract_dir / name).is_file() for name in names):
-        return extract_dir
+        return verify_dataset(extract_dir)
     if all((raw_dir / name).is_file() for name in names):
-        return raw_dir
+        return verify_dataset(raw_dir)
     zip_path = raw_dir / "occupancy+detection.zip"
     if not zip_path.is_file():
         raise FileNotFoundError(
@@ -65,7 +79,7 @@ def ensure_dataset() -> Path:
             if not destination.is_file():
                 # Zapis pod ustaloną nazwą; ścieżka z ZIP nie steruje miejscem zapisu.
                 destination.write_bytes(archive.read(matches[0]))
-    return extract_dir
+    return verify_dataset(extract_dir)
 
 
 def load_dataset(split: str = "train") -> pd.DataFrame:

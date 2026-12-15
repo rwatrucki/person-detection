@@ -1,5 +1,6 @@
 # Lokalne środowisko i pliki Pythona
 .venv/
+.venv-audyt/
 .cache/
 __pycache__/
 *.py[cod]
@@ -22,4 +23,8 @@ Thumbs.db
 ~$*
 *.tmp
 .env
-outputs/konsultacje.zip
+
+# Wyniki obliczeń są lokalne. W Git zachowujemy strukturę katalogów.
+/outputs/**
+!/outputs/**/
+!/outputs/**/.gitkeep

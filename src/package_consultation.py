@@ -6,24 +6,31 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 from src.data import PROJECT_ROOT, file_sha256
 from src.reporting import read_json, save_json
+from src.run_notebooks import NOTEBOOKS
 
 
 def main():
     execution = read_json("notebook_execution")
     reproduction = read_json("full_reproduction")
-    if len(execution["notebooks"]) != 8 or not reproduction["unit_tests_passed"]:
+    if [item["notebook"] for item in execution["notebooks"]] != NOTEBOOKS or not reproduction["unit_tests_passed"]:
         raise RuntimeError("Najpierw wykonaj i sprawdź komplet notebooków.")
+    if reproduction["fingerprint"] != read_json("frozen_solutions")["fingerprint"]:
+        raise RuntimeError("Powtórzenie dotyczy innego badania.")
+    for name, digest in execution["sources"].items():
+        if file_sha256(PROJECT_ROOT / name) != digest:
+            raise RuntimeError(f"Plik {name} zmienił się po wykonaniu notebooków.")
     for item in execution["notebooks"]:
         if file_sha256(PROJECT_ROOT / "notebooks" / item["notebook"]) != item["sha256"]:
             raise RuntimeError("Notebook zmienił się po wykonaniu. Uruchom go ponownie.")
     names = ["README.md", "config.yaml", "environment.yml", "requirements.txt", "requirements.lock.txt",
-             ".gitignore", "data/README.md", "docs/plan_pracy.md", "docs/proces_analizy.mmd",
+             ".gitignore", "data/README.md", "docs/plan_pracy.md",
              "docs/opis_projektu_dyplomowego.pdf"]
-    for pattern in ["src/*.py", "tests/*.py", "notebooks/*.ipynb", "outputs/figures/*.png",
+    for pattern in ["src/*.py", "tests/*.py", "outputs/figures/*.png",
                     "outputs/figures/*.svg", "outputs/models/*.joblib", "outputs/reports/*.html",
                     "outputs/tables/*.csv", "outputs/tables/*.json", "outputs/tables/*.txt"]:
         names.extend(p.relative_to(PROJECT_ROOT).as_posix() for p in PROJECT_ROOT.glob(pattern)
                      if p.name != "package_manifest.json")
+    names.extend("notebooks/" + name for name in NOTEBOOKS)
     names = sorted(set(names))
     entries = [{"path": name, "bytes": (PROJECT_ROOT / name).stat().st_size,
                 "sha256": file_sha256(PROJECT_ROOT / name)} for name in names]
@@ -32,7 +39,7 @@ def main():
         for name in names:
             archive.write(PROJECT_ROOT / name, "person-detection/" + name)
         archive.writestr("person-detection/START.txt",
-                         "Materiał obliczeniowy do konsultacji — 8 grudnia 2026 r.\n\n"
+                         "Materiał obliczeniowy do konsultacji\n\n"
                          "Rozpakuj cały katalog. Najpierw otwórz plik:\n"
                          "outputs/reports/07_ocena_koncowa_i_wnioski.html\n\n"
                          "Nie wymaga uruchamiania Pythona. Szczegóły są w raportach 00–06.\n"

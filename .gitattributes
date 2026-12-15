@@ -1,0 +1,7 @@
+*.py text eol=lf
+*.ipynb text eol=lf
+*.yaml text eol=lf
+requirements*.txt text eol=lf
+outputs/tables/*.json text eol=lf
+outputs/tables/*.csv text eol=lf
+*.joblib binary

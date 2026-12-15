@@ -7,9 +7,9 @@ import pandas as pd
 from threadpoolctl import threadpool_limits
 
 from src.cleaning import clean_data
-from src.data import PROJECT_ROOT, dataset_files, ensure_dataset, file_sha256, load_dataset
+from src.data import PROJECT_ROOT, dataset_files, ensure_dataset, file_sha256, load_dataset, load_training_data
 from src.evaluation import classification_scores, error_summary, prediction_table
-from src.experiments import predict_binary, training_identity
+from src.experiments import predict_binary, check_validation_files
 from src.features import make_features
 from src.reporting import output_dir, read_json, read_table, save_json, save_table, write_manifest
 
@@ -21,8 +21,7 @@ def evaluate_frozen_solutions():
     nie wracamy do doboru cech i parametrów tego badania.
     """
     frozen = read_json("frozen_solutions")
-    if frozen["fingerprint"] != training_identity()["fingerprint"]:
-        raise RuntimeError("Kod, dane lub konfiguracja różnią się od ustalonego badania.")
+    check_validation_files(frozen)
     for item in frozen["model_files"]:
         if file_sha256(PROJECT_ROOT / item["path"]) != item["sha256"]:
             raise RuntimeError("Zmieniony plik ustalonego modelu.")
@@ -38,18 +37,25 @@ def evaluate_frozen_solutions():
             if file_sha256(output_dir("tables") / name) != digest:
                 raise RuntimeError("Zapisane wyniki oceny zostały zmienione.")
         return read_table("test_results"), read_table("test_predictions", parse_dates=["date"])
+    train_dates = load_training_data().date
     metrics, predictions, audits = [], [], []
     with threadpool_limits(limits=1):
         for split in ["test_1", "test_2"]:
             test = clean_data(load_dataset(split))
-            X = make_features(test)
+            if split == "test_1" and test.date.max() >= train_dates.min():
+                raise ValueError("Pierwszy test musi kończyć się przed treningiem.")
+            if split == "test_2" and test.date.min() <= train_dates.max():
+                raise ValueError("Drugi test musi zaczynać się po treningu.")
             audits.append({"test_set": split, "wiersze": len(test), "od": str(test.date.min()),
                            "do": str(test.date.max()), "braki": int(test.isna().sum().sum()),
                            "brak_osob": int(test.Occupancy.eq(0).sum()), "obecnosc": int(test.Occupancy.eq(1).sum())})
-            for spec, model_file in zip(frozen["solutions"], frozen["model_files"]):
+            for spec, model_file in zip(frozen["solutions"], frozen["model_files"], strict=True):
                 if spec["solution"] != model_file["solution"]:
                     raise ValueError("Niepoprawne przypisanie plików modeli.")
                 pipeline = joblib.load(PROJECT_ROOT / model_file["path"])
+                X = make_features(test.drop(columns="Occupancy"), spec["variant"])
+                if list(X.columns) != model_file["columns"]:
+                    raise ValueError("Kolumny nie pasują do zapisanego modelu.")
                 prediction = predict_binary(pipeline, X)
                 metrics.append({"solution": spec["solution"], "test_set": split, "model": spec["model"],
                                 "variant": spec["variant"], "n_sensors": spec["n_sensors"],
@@ -66,7 +72,7 @@ def evaluate_frozen_solutions():
              save_table(predictions.loc[predictions.error.ne("poprawna")], "test_errors", index=False)]
     save_json({"identity": identity, "completed_at_utc": datetime.now(timezone.utc).isoformat(),
                "outputs": {p.name: file_sha256(p) for p in paths},
-               "prior_test_access": "techniczny audyt wykonany przed tym badaniem; bez wyboru modelu",
+               "prior_test_access": "Wyniki testów były już znane. Powtarzamy ustalony eksperyment.",
                "post_test_tuning": False}, "final_evaluation_record")
     write_manifest("ocena_koncowa", splits=("train", "test_1", "test_2"),
                    extra={"fingerprint": frozen["fingerprint"], "test_evaluation_complete": True})
