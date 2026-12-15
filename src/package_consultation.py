@@ -23,7 +23,7 @@ def main():
         if file_sha256(PROJECT_ROOT / "notebooks" / item["notebook"]) != item["sha256"]:
             raise RuntimeError("Notebook zmienił się po wykonaniu. Uruchom go ponownie.")
     names = ["README.md", "config.yaml", "environment.yml", "requirements.txt", "requirements.lock.txt",
-             ".gitignore", "data/README.md", "docs/plan_pracy.md", "docs/audyt.md",
+             ".gitignore", "data/README.md", "docs/plan_pracy.md",
              "docs/opis_projektu_dyplomowego.pdf"]
     for pattern in ["src/*.py", "tests/*.py", "outputs/figures/*.png",
                     "outputs/figures/*.svg", "outputs/models/*.joblib", "outputs/reports/*.html",
