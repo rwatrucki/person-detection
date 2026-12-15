@@ -1,5 +1,0 @@
-﻿model,klasyfikator,skalowanie
-dummy,DummyClassifier,False
-logistic_regression,LogisticRegression,True
-decision_tree,DecisionTreeClassifier,False
-random_forest,RandomForestClassifier,False

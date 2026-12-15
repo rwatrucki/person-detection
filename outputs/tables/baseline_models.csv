@@ -1,5 +1,0 @@
-﻿candidate,model,variant,parameters,n_sensors,calendar,humidity_ratio,mean_f1,mean_precision,mean_recall,mean_balanced_accuracy,std_f1,std_precision,std_recall,std_balanced_accuracy
-c5ec3d7f591127e0,logistic_regression,Temperature+Humidity+Light+CO2,"{""model__C"": 1.0}",4,False,False,0.9630702314223876,0.9529386191343098,0.9734481292517008,0.9810167129679096,0.028995145288262924,0.02361313572475784,0.03460373746367845,0.020953865469315512
-4be8e7c659db7a83,random_forest,Temperature+Humidity+Light+CO2,"{""model__max_depth"": null, ""model__min_samples_leaf"": 1}",4,False,False,0.9373933106248977,0.8900470372122798,0.9974489795918369,0.9847465229547316,0.0801284433670584,0.14589280439021074,0.0036076876591149636,0.01672994320350611
-5d68f34d907b342e,decision_tree,Temperature+Humidity+Light+CO2,"{""model__max_depth"": null, ""model__min_samples_leaf"": 1}",4,False,False,0.5443629606882804,0.5700656022526436,0.5892857142857142,0.7594470674395413,0.4158706927071503,0.21459122308363282,0.5808377131175212,0.2856870719791581
-dummy,dummy,Temperature+Humidity+Light+CO2,{},4,False,False,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0.0
